@@ -49,6 +49,7 @@ import thanksgivingBibleVerses from './bodies/thanksgiving-bible-verses-to-share
 import hardTimeVerses from './bodies/bible-verses-for-a-friend-going-through-a-hard-time.js';
 import friendshipVerses from './bodies/bible-verses-about-friendship.js';
 import newYearVerses from './bodies/new-year-bible-verses.js';
+import christmasPrayers from './bodies/christmas-prayers-for-family-and-friends.js';
 import whatIsAnOikos from './bodies/what-is-an-oikos.js';
 import whatToSayWhenSomeoneIsHurting from './bodies/what-to-say-when-someone-is-hurting.js';
 
@@ -95,6 +96,7 @@ const bodies = {
   'bible-verses-for-a-friend-going-through-a-hard-time': hardTimeVerses,
   'bible-verses-about-friendship': friendshipVerses,
   'new-year-bible-verses': newYearVerses,
+  'christmas-prayers-for-family-and-friends': christmasPrayers,
   'what-is-an-oikos': whatIsAnOikos,
   'what-to-say-when-someone-is-hurting': whatToSayWhenSomeoneIsHurting,
 };

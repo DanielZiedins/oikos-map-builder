@@ -11,11 +11,16 @@ const PRODUCTION_HOSTS = new Set(['www.oikosmap.com', 'oikosmap.com']);
 // Automated browsers run the page's JavaScript too: Googlebot and Bingbot
 // render it, and so do Lighthouse and headless QA. Each fired article_view as a
 // "reader", so a speed audit or a crawl looked like traffic.
-const AUTOMATED = /bot|crawl|spider|slurp|headless|lighthouse|chrome-lighthouse|pagespeed|preview|facebookexternalhit|embedly/i;
+// Not a bare "bot": that also matches real phones (the CUBOT brand).
+const AUTOMATED =
+  /\bbot\b|bot\/|bot;|\+http|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|googleother|gptbot|claudebot|perplexity|bytespider|petalbot|yandex|baiduspider|applebot|ahrefs|semrush/i;
 
 function isAutomated() {
   try {
-    return navigator.webdriver === true || AUTOMATED.test(navigator.userAgent || '');
+    if (navigator.webdriver === true || AUTOMATED.test(navigator.userAgent || '')) return true;
+    // Search engines render pages in windows thousands of pixels tall and do
+    // not identify themselves as a webdriver. No person's screen is this tall.
+    return window.innerHeight > 2400;
   } catch {
     return false;
   }

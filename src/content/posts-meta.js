@@ -562,6 +562,19 @@ export const postsMeta = [
     excerpt:
       "Most resolutions are about us. Here is one about the people around you, and it takes five minutes a day.",
   },
+  {
+    slug: "christmas-prayers-for-family-and-friends",
+    order: 45,
+    title: "14 Christmas Prayers for Family and Friends Who Don’t Know Jesus",
+    description:
+      "Christmas prayers for unsaved family and friends, each built on a verse from the Christmas story (NIV). Type a name and every prayer becomes theirs: for an open heart, the family table, loved ones far away, and the days after.",
+    date: "2026-12-03",
+    readingTime: "6 min read",
+    tags: ["Prayer", "Scripture", "Family"],
+    kicker: "Step one · Pray",
+    excerpt:
+      "One week a year, the whole culture sings about Jesus, and you may sit across the table from someone you have prayed for all year.",
+  },
 ];
 
 export const sortedPostsMeta = [...postsMeta].sort((a, b) => a.order - b.order);
@@ -613,7 +626,7 @@ export const readingPath = [
     id: 'pray',
     label: 'Pray',
     note: 'Name people before God, daily — then widen it to your street and city.',
-    slugs: ['how-to-pray-for-unsaved-family-and-friends', 'bible-verses-to-pray-for-unsaved-loved-ones', 'advent-prayer-calendar-for-your-oikos', 'new-year-bible-verses', 'how-to-prayer-walk', 'praying-for-your-city'],
+    slugs: ['how-to-pray-for-unsaved-family-and-friends', 'bible-verses-to-pray-for-unsaved-loved-ones', 'advent-prayer-calendar-for-your-oikos', 'christmas-prayers-for-family-and-friends', 'new-year-bible-verses', 'how-to-prayer-walk', 'praying-for-your-city'],
   },
   {
     id: 'care',
@@ -645,6 +658,8 @@ export const readingPath = [
 // set with short labels. scripts/build-blog.js fails the build if a slug here
 // stops existing, so the rail can never link to a missing page.
 export const verseCollections = [
+  { slug: 'christmas-bible-verses-to-share', label: 'Christmas', color: '#f45d48' },
+  { slug: 'christmas-prayers-for-family-and-friends', label: 'Christmas prayers for loved ones', color: '#f3cf74' },
   { slug: 'bible-verses-to-pray-for-unsaved-loved-ones', label: 'To pray for loved ones', color: '#14b8a6' },
   { slug: 'bible-verses-for-a-friend-going-through-a-hard-time', label: 'For a friend in a hard time', color: '#8b5cf6' },
   { slug: 'bible-verses-about-friendship', label: 'Friendship', color: '#f59e0b' },
@@ -652,7 +667,6 @@ export const verseCollections = [
   { slug: 'bible-verses-about-evangelism', label: 'Sharing your faith', color: '#516cf0' },
   { slug: 'bible-verses-about-discipleship', label: 'Discipleship', color: '#14b8a6' },
   { slug: 'thanksgiving-bible-verses-to-share', label: 'Thanksgiving and gratitude', color: '#f59e0b' },
-  { slug: 'christmas-bible-verses-to-share', label: 'Christmas', color: '#f45d48' },
   { slug: 'new-year-bible-verses', label: 'The New Year', color: '#516cf0' },
 ].map((item) => {
   const post = postsMeta.find((entry) => entry.slug === item.slug);

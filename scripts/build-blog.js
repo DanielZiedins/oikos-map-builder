@@ -428,7 +428,7 @@ posts.forEach((post) => {
 // Bump CONTENT_UPDATED when the hub pages themselves change; article dates come
 // from posts-meta. The journal index changes whenever an article is added, so
 // it takes whichever is newer.
-const CONTENT_UPDATED = '2026-11-16';
+const CONTENT_UPDATED = '2026-12-03';
 const latestPost = posts.map((post) => post.date).sort().at(-1);
 const today = [CONTENT_UPDATED, latestPost].sort().at(-1);
 const urls = [
@@ -524,7 +524,20 @@ ${rssItems}
 
 // --- Branded 404 -----------------------------------------------------------
 // Vercel serves 404.html from the output root for unmatched routes. Static on
-// purpose: no bundle, and it still works if the app fails to boot.
+// purpose: no bundle, and it still works if the app fails to boot. The guide
+// list comes from the article data, so a renamed article can't leave a dead link.
+const { postsMeta: allPostsMeta } = await import(resolve(root, 'src/content/posts-meta.js'));
+const notFoundGuides = [
+  'bible-verses-to-pray-for-unsaved-loved-ones',
+  'christmas-prayers-for-family-and-friends',
+  'spiritual-conversation-starters',
+  'free-printable-oikos-map-template',
+  'oikos-evangelism-guide',
+].map((slug) => {
+  const post = allPostsMeta.find((entry) => entry.slug === slug);
+  if (!post) throw new Error(`404 page: unknown article ${slug}`);
+  return `        <li><a href="/blog/${slug}">${esc(post.title)}</a></li>`;
+}).join('\n');
 writeFileSync(
   resolve(root, 'public/404.html'),
   `<!doctype html>
@@ -551,10 +564,29 @@ writeFileSync(
       a.primary{color:#fff8ec;background:#26201c;border-color:transparent}
       a.secondary{color:#26201c;background:rgba(255,253,247,.8)}
       a:hover{transform:translateY(-1px)}
+      .orbit{display:block;width:120px;height:120px;margin:0 0 22px}
+      .ring{animation:spin 40s linear infinite;transform-origin:60px 60px}
+      .dot{transform-box:fill-box;transform-origin:center;animation:float 6s ease-in-out infinite}
+      .dot:nth-of-type(2){animation-delay:-1.2s}.dot:nth-of-type(3){animation-delay:-2.4s}.dot:nth-of-type(4){animation-delay:-3.6s}.dot:nth-of-type(5){animation-delay:-4.8s}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes float{50%{transform:translateY(-4px)}}
+      h2{margin:34px 0 12px;font-size:.78rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#62564e}
+      ol{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+      ol a{display:flex;min-height:44px;padding:10px 16px;border-radius:12px;background:#fffdf7;color:#26201c;font-weight:700;line-height:1.35}
+      @media (prefers-reduced-motion:reduce){.ring,.dot{animation:none}}
     </style>
   </head>
   <body>
     <main>
+      <svg class="orbit" viewBox="0 0 120 120" aria-hidden="true">
+        <g class="ring"><circle cx="60" cy="60" r="44" fill="none" stroke="#26201c" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 7"/></g>
+        <circle class="dot" cx="60" cy="16" r="7" fill="#f45d48"/>
+        <circle class="dot" cx="102" cy="46" r="7" fill="#14b8a6"/>
+        <circle class="dot" cx="86" cy="96" r="7" fill="#f59e0b"/>
+        <circle class="dot" cx="34" cy="96" r="7" fill="#516cf0"/>
+        <circle class="dot" cx="18" cy="46" r="7" fill="#8b5cf6"/>
+        <circle cx="60" cy="60" r="17" fill="#26201c"/><circle cx="60" cy="60" r="12" fill="#fff8ec"/>
+      </svg>
       <p class="kicker">404 &middot; Page not found</p>
       <h1>That page is not here.</h1>
       <p>The link may be old or mistyped &mdash; but the map is still free, and the people God has placed around you are still worth praying for.</p>
@@ -562,6 +594,10 @@ writeFileSync(
         <li><a class="primary" href="/">Build your Oikos Map &rarr;</a></li>
         <li><a class="secondary" href="/blog">Read the Oikos Journal</a></li>
       </ul>
+      <h2>Most-read guides</h2>
+      <ol>
+${notFoundGuides}
+      </ol>
     </main>
   </body>
 </html>
