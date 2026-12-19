@@ -61,6 +61,7 @@ export default {
         'A verse is a beautiful start. This season, consider taking one more step with the people on your heart:',
       ],
       list: [
+        '<strong>Pray for them by name.</strong> <a href="/blog/christmas-prayers-for-family-and-friends">14 Christmas prayers for family and friends who don’t know Jesus</a>: type their name and every prayer becomes theirs.',
         '<strong>Pray for them through Advent.</strong> <a href="/blog/advent-prayer-calendar-for-your-oikos">The 25-day Advent prayer calendar</a> gives you a verse and a prayer for each day, with a free calendar download.',
         '<strong>Invite them to a Christmas Eve service.</strong> <a href="/blog/how-to-invite-someone-to-church">How to invite someone without it being awkward.</a>',
         '<strong>Talk about it at the table.</strong> <a href="/blog/talking-about-jesus-with-family-at-the-holidays">How to talk about Jesus with family at Christmas.</a>',
