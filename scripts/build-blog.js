@@ -22,7 +22,7 @@ const { posts, sortedPosts, readingMinutes } = await import(resolve(root, 'src/c
     .filter((entry) => entry.stated !== entry.actual);
   if (wrong.length) {
     throw new Error(
-      `readingTime out of date: ${wrong.map((w) => `${w.slug} says ${w.stated}, is ${w.actual}`).join('; ')} — update posts-meta.js`,
+      `readingTime out of date: ${wrong.map((w) => `${w.slug} says ${w.stated}, is ${w.actual}`).join('; ')}: update posts-meta.js`,
     );
   }
 }
@@ -38,7 +38,7 @@ const { escapeText, fold } = await import(resolve(root, 'src/reminder.js'));
 // Every article needs its own social preview (npm run og writes them).
 {
   const missing = posts.filter((post) => !existsSync(resolve(root, 'public/og', `${post.slug}.png`))).map((p) => p.slug);
-  if (missing.length) throw new Error(`Missing social preview image for: ${missing.join(', ')} — run npm run og`);
+  if (missing.length) throw new Error(`Missing social preview image for: ${missing.join(', ')}: run npm run og`);
 }
 
 // Every article must sit somewhere on the reading path (src/content/posts-meta.js).
@@ -116,7 +116,7 @@ function stripTags(value) {
     .trim();
 }
 
-function head({ title, description, canonical, extraSchema = [], published, image = `${SITE}/og-image.png`, imageAlt = 'Oikos Map Builder — see the people God has placed around you' }) {
+function head({ title, description, canonical, extraSchema = [], published, image = `${SITE}/og-image.png`, imageAlt = 'Oikos Map Builder: see the people God has placed around you' }) {
   const schema = JSON.stringify(extraSchema, null, 2);
   return `    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -217,7 +217,7 @@ function postNoscript(post) {
 function postSchema(post) {
   const verses = (post.sections || [])
     .flatMap((section) => section.list || [])
-    .map((item) => /^<strong>([^<]+)<\/strong> — <em>"(.+?)"<\/em>/.exec(item))
+    .map((item) => /^<strong>([^<]+)<\/strong>: <em>"(.+?)"<\/em>/.exec(item))
     .filter(Boolean)
     .map((match) => ({ ref: match[1], text: stripTags(match[2]) }));
   const url = `${SITE}/blog/${post.slug}`;
@@ -416,7 +416,7 @@ posts.forEach((post) => {
         extraSchema: postSchema(post),
         published: post.date,
         image: `${SITE}/og/${post.slug}.png`,
-        imageAlt: `${post.title} — The Oikos Journal, by Daniel Ziedins`,
+        imageAlt: `${post.title}: The Oikos Journal, by Daniel Ziedins`,
       }),
       noscript: postNoscript(post),
     }),
@@ -589,7 +589,7 @@ writeFileSync(
       </svg>
       <p class="kicker">404 &middot; Page not found</p>
       <h1>That page is not here.</h1>
-      <p>The link may be old or mistyped &mdash; but the map is still free, and the people God has placed around you are still worth praying for.</p>
+      <p>The link may be old or mistyped, but the map is still free, and the people God has placed around you are still worth praying for.</p>
       <ul>
         <li><a class="primary" href="/">Build your Oikos Map &rarr;</a></li>
         <li><a class="secondary" href="/blog">Read the Oikos Journal</a></li>

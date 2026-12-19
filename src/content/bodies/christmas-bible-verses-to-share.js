@@ -2,11 +2,11 @@
 // word, inside quotation marks; the "Share it" lines are commentary. No year in
 // the copy, so it works every December.
 
-const v = (ref, text, share) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Share it: ${share}`;
+const v = (ref, text, share) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Share it: ${share}`;
 
 export default {
   intro: [
-    'Christmas cards, group chats, captions, the note on a plate of cookies for the neighbours — December is full of small moments where a single verse can say more than a paragraph of your own words.',
+    'Christmas cards, group chats, captions, the note on a plate of cookies for the neighbours: December is full of small moments where a single verse can say more than a paragraph of your own words.',
     'Here are 25 Christmas Bible verses to share with friends, family and neighbours, from the prophecies to the manger to the meaning of it all. Each has a tap-to-copy button and a suggestion for where it fits.',
   ],
   sections: [
@@ -52,7 +52,7 @@ export default {
         v('1 John 4:9', 'This is how God showed his love among us: He sent his one and only Son into the world that we might live through him.', 'A simple, clear Christmas message.'),
         v('Titus 2:11', 'For the grace of God has appeared that offers salvation to all people.', 'For someone who thinks Christmas is not for them.'),
         v('Romans 6:23', 'For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.', 'For a conversation about the real gift.'),
-        v('2 Corinthians 9:15', 'Thanks be to God for his indescribable gift!', 'The shortest Christmas card verse — and maybe the best.'),
+        v('2 Corinthians 9:15', 'Thanks be to God for his indescribable gift!', 'The shortest Christmas card verse, and maybe the best.'),
       ],
     },
     {

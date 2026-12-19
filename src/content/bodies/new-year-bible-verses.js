@@ -3,7 +3,7 @@
 // "Carry it" lines are commentary. No year in the copy, so it works every
 // January.
 
-const v = (ref, text, carry) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Carry it: ${carry}`;
+const v = (ref, text, carry) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Carry it: ${carry}`;
 
 export default {
   intro: [

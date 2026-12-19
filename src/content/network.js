@@ -40,7 +40,7 @@ export const networkSites = [
     group: 'growth',
     tagline: 'Seek the Kingdom first, in every sphere',
     blurb:
-      'A call to put the Kingdom first in work, business, art, media, family, and civic life — the places your oikos actually lives.',
+      'A call to put the Kingdom first in work, business, art, media, family, and civic life: the places your oikos actually lives.',
     relevance: 'Your oikos includes your workplace and your feed, not just your street.',
   },
   {
@@ -100,7 +100,7 @@ export const networkSites = [
     group: 'gather',
     tagline: 'A city gathered around one name',
     blurb:
-      'Two days of worship, hope, and encounter in Hamilton — the kind of event you can actually invite your oikos to.',
+      'Two days of worship, hope, and encounter in Hamilton: the kind of event you can actually invite your oikos to.',
     relevance: 'Sometimes the easiest first invitation is not to church. It is to something joyful.',
   },
   {
@@ -110,7 +110,7 @@ export const networkSites = [
     group: 'gather',
     tagline: 'Revive the city, together',
     blurb:
-      'Daily Kingdom acts, a live prayer wall, and church crews — a whole community lighting up one city at a time.',
+      'Daily Kingdom acts, a live prayer wall, and church crews: a whole community lighting up one city at a time.',
     relevance: 'Turns "love your neighbour" into something you and your friends can do today.',
   },
   {
@@ -130,7 +130,7 @@ export const networkSites = [
     tagline: 'Church-led disaster relief',
     blurb:
       'When crisis hits, the Church shows up. Practical relief coordinated by local congregations.',
-    relevance: 'Care at its most urgent — love with boots on.',
+    relevance: 'Care at its most urgent: love with boots on.',
   },
   {
     name: 'Daniel Ziedins',
@@ -146,7 +146,7 @@ export const networkSites = [
     url: 'https://www.kd-ziedins.com',
     host: 'KD-Ziedins.com',
     group: 'people',
-    tagline: 'Love Overflow — a marriage on mission',
+    tagline: 'Love Overflow: a marriage on mission',
     blurb: 'Daniel and Katie, serving with e3 Canada, and what it looks like to do this as a family.',
     relevance: 'Mission is not a solo sport, and it starts at home.',
   },
@@ -157,7 +157,7 @@ export const networkSites = [
     group: 'culture',
     tagline: 'Seek first. Live different.',
     blurb:
-      'A Christian lifestyle and performance culture brand built on Matthew 6:33 — apparel, athletes, creators and stories carrying the Kingdom into culture, with a heart to fund street outreach through Love on The World. Coming soon.',
+      'A Christian lifestyle and performance culture brand built on Matthew 6:33: apparel, athletes, creators and stories carrying the Kingdom into culture, with a heart to fund street outreach through Love on The World. Coming soon.',
     relevance: 'Your oikos includes the culture you move through every day.',
   },
   {

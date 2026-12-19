@@ -6,7 +6,7 @@
 export default {
   intro: [
     'Some of the most fruitful ministry in any city does not happen in a building. It happens on a street corner on a Thursday night, where two or three ordinary believers show up every week to pray for people, meet practical needs and share the good news of Jesus.',
-    'If you have felt a pull to do something like that where you live, this guide is for you. Here is how to start a street outreach group — who you need, what a night actually looks like, how to stay safe and wise, and where to get free coaching so you are not doing it alone.',
+    'If you have felt a pull to do something like that where you live, this guide is for you. Here is how to start a street outreach group, who you need, what a night actually looks like, how to stay safe and wise, and where to get free coaching so you are not doing it alone.',
   ],
   sections: [
     {
@@ -22,9 +22,9 @@ export default {
         '<a href="https://www.loveontheworld.com/start-a-group" target="_blank" rel="noopener">Love on The World</a>, which began on the streets of Hamilton, Ontario in 2014 and now has groups out weekly in 12 cities, describes the path in five simple steps. In our words:',
       ],
       list: [
-        '<strong>Pray and seek God.</strong> Ask Him to confirm the burden on your heart for your city — and for the people you will meet.',
+        '<strong>Pray and seek God.</strong> Ask Him to confirm the burden on your heart for your city, and for the people you will meet.',
         '<strong>Gather two or three believers.</strong> Ask people you trust, who are reliable and kind. Faithfulness beats experience.',
-        '<strong>Pick a place and a day.</strong> Somewhere people already gather — a downtown block, a park, a transit stop, outside a shelter. Choose a consistent day and time.',
+        '<strong>Pick a place and a day.</strong> Somewhere people already gather: a downtown block, a park, a transit stop, outside a shelter. Choose a consistent day and time.',
         '<strong>Show up consistently.</strong> Rain or shine. Consistency builds trust: regulars start to recognise you, and conversations go deeper week by week.',
         '<strong>Love people boldly.</strong> Pray for people, share the Gospel, meet practical needs, and treat everyone with dignity.',
       ],
@@ -36,7 +36,7 @@ export default {
       ],
       list: [
         '<strong>Gather and pray (15 minutes).</strong> Meet nearby, pray for open doors, and pair up.',
-        '<strong>Go out in pairs (60 minutes).</strong> Offer something simple — a coffee, a snack, a warm pair of socks — and ask, "Is there anything we can pray for you about?" Most people say yes.',
+        '<strong>Go out in pairs (60 minutes).</strong> Offer something simple (a coffee, a snack, a warm pair of socks), and ask, "Is there anything we can pray for you about?" Most people say yes.',
         '<strong>Listen first.</strong> Ask their name and use it. Many people on the street rarely hear their own name said kindly.',
         '<strong>Share when there is an opening.</strong> Your story, then the Gospel. <a href="/blog/how-to-share-your-testimony">Your testimony in three minutes</a> and <a href="/blog/how-to-lead-someone-to-jesus">how to lead someone to Jesus</a> will help.',
         '<strong>Regroup and debrief (15 minutes).</strong> Share stories, pray for the people you met by name, and note anyone to look for next week.',
@@ -53,7 +53,7 @@ export default {
       list: [
         'Hot drinks, water and simple snacks.',
         'Seasonal items: socks, gloves and hats in winter; sunscreen and water in summer.',
-        'Knowing local resources — shelters, food banks, addiction and mental-health services — so you can point people to real help.',
+        'Knowing local resources (shelters, food banks, addiction and mental-health services), so you can point people to real help.',
         'A small budget your team agrees on in advance, so generosity stays sustainable.',
       ],
     },
@@ -64,7 +64,7 @@ export default {
         '<strong>Pair men with men and women with women</strong> for one-on-one conversations where wise.',
         '<strong>Respect people\'s space and choices.</strong> If someone says no, smile and move on.',
         '<strong>Do not give out your home address</strong> or promise what you cannot deliver.',
-        '<strong>Know when to call for help</strong> — medical emergencies and crises need professionals.',
+        '<strong>Know when to call for help</strong>: medical emergencies and crises need professionals.',
         '<strong>Check local rules</strong> for handing out food or gathering in public spaces.',
         '<strong>Stay connected to a local church</strong> for prayer, accountability and a place to bring new believers.',
       ],
@@ -79,7 +79,7 @@ export default {
       heading: 'You do not have to do it alone',
       paragraphs: [
         'Love on The World describes itself as a movement, not a franchise: there is no fee to start or run a group, and they come alongside new groups with encouragement, coaching and practical tools. If you would like help, you can apply to start a "Love on [Your City]" group at <a href="https://www.loveontheworld.com/start-a-group" target="_blank" rel="noopener">loveontheworld.com/start-a-group</a>.',
-        'And keep your own oikos close while you go. The people on your street, at work and in your family still need you too — <a href="/#builder">map them</a> and pray for them by name.',
+        'And keep your own oikos close while you go. The people on your street, at work and in your family still need you too: <a href="/#builder">map them</a> and pray for them by name.',
         '<em>"Never be lacking in zeal, but keep your spiritual fervor, serving the Lord"</em> (Romans 12:11).',
       ],
     },

@@ -50,7 +50,7 @@ export const llmsFirstUse = [
 export const llmsFaq = [
   {
     q: 'Is there a printable Oikos Map template?',
-    a: 'Yes. A free two-page PDF is available at https://www.oikosmap.com/downloads/oikos-map-template.pdf — page one is the map with circles for family, friends, work, school and neighbours; page two is a five-person prayer and next-step plan. It is free to print and share for ministry use. A guide is at https://www.oikosmap.com/blog/free-printable-oikos-map-template',
+    a: 'Yes. A free two-page PDF is available at https://www.oikosmap.com/downloads/oikos-map-template.pdf: page one is the map with circles for family, friends, work, school and neighbours; page two is a five-person prayer and next-step plan. It is free to print and share for ministry use. A guide is at https://www.oikosmap.com/blog/free-printable-oikos-map-template',
   },
   {
     q: 'Can Oikos Map remind me to pray?',

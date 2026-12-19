@@ -37,7 +37,7 @@ export const prayerVerses = [
   {
     ref: 'Matthew 9:38',
     text: 'Ask the Lord of the harvest, therefore, to send out workers into his harvest field.',
-    prayer: 'Send someone to {name} this month — and make me willing if it is me.',
+    prayer: 'Send someone to {name} this month, and make me willing if it is me.',
   },
   {
     ref: 'Romans 2:4',
@@ -62,7 +62,7 @@ export const prayerVerses = [
   {
     ref: 'Galatians 6:9',
     text: 'Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.',
-    prayer: 'I am not giving up on {name}. Renew my strength — the proper time is coming.',
+    prayer: 'I am not giving up on {name}. Renew my strength: the proper time is coming.',
   },
 ];
 

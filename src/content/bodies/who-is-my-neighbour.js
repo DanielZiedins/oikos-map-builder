@@ -3,7 +3,7 @@
 
 export default {
   intro: [
-    '"Love your neighbour as yourself" might be the most quoted line in the Bible — printed on mugs, painted on fences and posted on signs. It is also one of the most avoided. Most of us are quietly asking the same question a lawyer asked Jesus two thousand years ago: who, exactly, counts?',
+    '"Love your neighbour as yourself" might be the most quoted line in the Bible: printed on mugs, painted on fences and posted on signs. It is also one of the most avoided. Most of us are quietly asking the same question a lawyer asked Jesus two thousand years ago: who, exactly, counts?',
     'Jesus\' answer was the parable of the Good Samaritan, and it turned the question upside down. Here is what "love your neighbour" means in the Bible, who your neighbour is, and what it looks like on your actual street this week.',
   ],
   sections: [
@@ -18,35 +18,35 @@ export default {
       heading: 'The question behind the question',
       paragraphs: [
         'In Luke 10, an expert in the law asks Jesus how to inherit eternal life. Jesus asks what the law says, and the man answers well: <em>"\'Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind\'; and, \'Love your neighbor as yourself\'"</em> (Luke 10:27).',
-        'Then comes the telling line: <em>"But he wanted to justify himself, so he asked Jesus, \'And who is my neighbor?\'"</em> (Luke 10:29). He was looking for the edge of the command — the point beyond which he was off the hook.',
+        'Then comes the telling line: <em>"But he wanted to justify himself, so he asked Jesus, \'And who is my neighbor?\'"</em> (Luke 10:29). He was looking for the edge of the command: the point beyond which he was off the hook.',
       ],
     },
     {
       heading: 'The Good Samaritan in brief',
       paragraphs: [
         'Jesus tells of a man beaten by robbers and left half dead on the road from Jerusalem to Jericho. A priest sees him and passes by on the other side. So does a Levite. Both were respected religious men.',
-        'Then a Samaritan — someone the lawyer\'s people despised — comes along: <em>"But a Samaritan, as he traveled, came where the man was; and when he saw him, he took pity on him"</em> (Luke 10:33). He bandages his wounds, puts him on his own donkey, takes him to an inn, pays for his care and promises to cover whatever else it costs.',
+        'Then a Samaritan, someone the lawyer\'s people despised, comes along: <em>"But a Samaritan, as he traveled, came where the man was; and when he saw him, he took pity on him"</em> (Luke 10:33). He bandages his wounds, puts him on his own donkey, takes him to an inn, pays for his care and promises to cover whatever else it costs.',
       ],
     },
     {
       heading: 'Jesus flips the question',
       paragraphs: [
         'Notice how Jesus ends it. He does not answer "who is my neighbour?" He asks a different question: <em>"\'Which of these three do you think was a neighbor to the man who fell into the hands of robbers?\' The expert in the law replied, \'The one who had mercy on him.\' Jesus told him, \'Go and do likewise\'"</em> (Luke 10:36–37).',
-        'The lawyer wanted to know who qualified to receive his love. Jesus asked who would <em>become</em> a neighbour by showing it. The point is not drawing a circle around the people you must love. It is crossing the road toward whoever is in front of you — including people you would rather avoid.',
+        'The lawyer wanted to know who qualified to receive his love. Jesus asked who would <em>become</em> a neighbour by showing it. The point is not drawing a circle around the people you must love. It is crossing the road toward whoever is in front of you, including people you would rather avoid.',
       ],
     },
     {
       heading: 'So who is my neighbour?',
       paragraphs: [
-        'In Jesus\' answer, your neighbour is anyone in need whom God puts in your path — regardless of race, religion, politics or how they treat you. That is wide. But it is also concrete. You cannot love "humanity" in general; you can love the person in front of you.',
+        'In Jesus\' answer, your neighbour is anyone in need whom God puts in your path: regardless of race, religion, politics or how they treat you. That is wide. But it is also concrete. You cannot love "humanity" in general; you can love the person in front of you.',
         'Which is why it helps to start with the people you literally see every week:',
       ],
       list: [
-        '<strong>The people next door and across the street</strong> — the most literal neighbours, and often the ones we know least.',
-        '<strong>Your household and extended family</strong> — love that does not reach home is not finished.',
-        '<strong>Coworkers and classmates</strong> — the people you spend most of your waking hours with.',
-        '<strong>The people who serve you</strong> — the cashier, the driver, the cleaner, the barista.',
-        '<strong>People who are hard to love</strong> — the Samaritan in the parable crossed a deep social divide. Who is yours?',
+        '<strong>The people next door and across the street</strong>: the most literal neighbours, and often the ones we know least.',
+        '<strong>Your household and extended family</strong>: love that does not reach home is not finished.',
+        '<strong>Coworkers and classmates</strong>: the people you spend most of your waking hours with.',
+        '<strong>The people who serve you</strong>: the cashier, the driver, the cleaner, the barista.',
+        '<strong>People who are hard to love</strong>: the Samaritan in the parable crossed a deep social divide. Who is yours?',
       ],
       after: [
         'The Bible\'s word for that everyday circle is <em>oikos</em>. <a href="/blog/what-is-an-oikos">What Is an Oikos?</a> explains it, and an <a href="/#builder">Oikos Map</a> helps you actually name them.',
@@ -62,7 +62,7 @@ export default {
         '<strong>Notice needs.</strong> The Samaritan "saw" before he helped. Slow down enough to see.',
         '<strong>Offer one practical thing:</strong> a meal, a lift, help with a move, shovelling a driveway, minding a pet.',
         '<strong>Be interruptible.</strong> The Samaritan\'s plans changed that day. Love often arrives as an inconvenience.',
-        '<strong>Pray for your neighbours by name</strong> — try <a href="/blog/how-to-prayer-walk">a short prayer walk</a> past their homes.',
+        '<strong>Pray for your neighbours by name</strong>: try <a href="/blog/how-to-prayer-walk">a short prayer walk</a> past their homes.',
         '<strong>Open your door.</strong> A simple barbecue or coffee does more for a street than years of polite waves.',
       ],
       after: [
@@ -94,7 +94,7 @@ export default {
     },
     {
       q: 'What is the meaning of the Good Samaritan parable?',
-      a: 'A man beaten by robbers is ignored by a priest and a Levite but cared for by a Samaritan — a despised outsider. Jesus uses it to teach that loving your neighbour means showing mercy to anyone in need, even across deep divides, and ends with the command "Go and do likewise."',
+      a: 'A man beaten by robbers is ignored by a priest and a Levite but cared for by a Samaritan: a despised outsider. Jesus uses it to teach that loving your neighbour means showing mercy to anyone in need, even across deep divides, and ends with the command "Go and do likewise."',
     },
     {
       q: 'How can I love my neighbour practically?',

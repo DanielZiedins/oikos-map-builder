@@ -3,7 +3,7 @@
 
 export default {
   intro: [
-    'If the thought of talking about Jesus with someone you know makes your heart race, you are not unusual — and you are not a bad Christian. Fear is one of the most common reasons believers stay quiet, even when they love the people around them deeply.',
+    'If the thought of talking about Jesus with someone you know makes your heart race, you are not unusual, and you are not a bad Christian. Fear is one of the most common reasons believers stay quiet, even when they love the people around them deeply.',
     'The good news is that the Bible takes that fear seriously and speaks straight to it. Here are the five fears most of us carry about evangelism, what Scripture says about each, and small practical steps that make courage grow.',
   ],
   sections: [
@@ -11,14 +11,14 @@ export default {
       heading: 'You are in good company',
       paragraphs: [
         'Moses argued with God about it: <em>"Pardon your servant, Lord. I have never been eloquent, neither in the past nor since you have spoken to your servant. I am slow of speech and tongue"</em> (Exodus 4:10). God\'s answer was not "you are actually great at speaking," but <em>"Now go; I will help you speak and will teach you what to say"</em> (Exodus 4:12).',
-        'Even Paul — the boldest evangelist in the New Testament — admitted: <em>"I came to you in weakness with great fear and trembling"</em> (1 Corinthians 2:3). Courage is not the absence of fear. It is obedience while afraid.',
+        'Even Paul, the boldest evangelist in the New Testament, admitted: <em>"I came to you in weakness with great fear and trembling"</em> (1 Corinthians 2:3). Courage is not the absence of fear. It is obedience while afraid.',
       ],
     },
     {
       heading: 'Fear 1: "They will reject me"',
       paragraphs: [
         'This is the big one. We fear awkwardness, rejection and losing friendships. Scripture names it plainly: <em>"Fear of man will prove to be a snare, but whoever trusts in the LORD is kept safe"</em> (Proverbs 29:25).',
-        'Two things help. First, most people are far less offended by an honest, kind conversation than we imagine — especially from a friend who has loved them well. Second, if they do reject the message, they are not rejecting you. Jesus said as much: those who rejected His messengers were rejecting Him (Luke 10:16). Your job is faithfulness, not their response.',
+        'Two things help. First, most people are far less offended by an honest, kind conversation than we imagine, especially from a friend who has loved them well. Second, if they do reject the message, they are not rejecting you. Jesus said as much: those who rejected His messengers were rejecting Him (Luke 10:16). Your job is faithfulness, not their response.',
       ],
     },
     {
@@ -31,8 +31,8 @@ export default {
     {
       heading: 'Fear 3: "I\'ll ruin the relationship"',
       paragraphs: [
-        'This fear is often loving at its root — you care about the person. But consider the other side: if you believe Jesus is the best news in the world, never mentioning Him is not the most loving option either.',
-        'Relationships rarely break over a gentle, respectful conversation. They break over pressure, arguments and judgment — all of which you can avoid. <em>"Do this with gentleness and respect"</em> (1 Peter 3:15). <a href="/blog/evangelism-without-being-weird">Evangelism Without Being Weird</a> shows how to keep it natural.',
+        'This fear is often loving at its root: you care about the person. But consider the other side: if you believe Jesus is the best news in the world, never mentioning Him is not the most loving option either.',
+        'Relationships rarely break over a gentle, respectful conversation. They break over pressure, arguments and judgment, all of which you can avoid. <em>"Do this with gentleness and respect"</em> (1 Peter 3:15). <a href="/blog/evangelism-without-being-weird">Evangelism Without Being Weird</a> shows how to keep it natural.',
       ],
     },
     {
@@ -66,7 +66,7 @@ export default {
         '<strong>Mention church or faith casually</strong> when someone asks about your weekend.',
         '<strong>Ask one good question.</strong> <a href="/blog/spiritual-conversation-starters">Here are 30.</a>',
         '<strong>Tell one part of your story.</strong> One sentence about what Jesus has meant to you this week.',
-        '<strong>Go with someone.</strong> Join an outreach night with others — <a href="/blog/how-to-start-a-street-outreach-group">here is how groups do it</a> — or pair up with a braver friend.',
+        '<strong>Go with someone.</strong> Join an outreach night with others, <a href="/blog/how-to-start-a-street-outreach-group">here is how groups do it</a>, or pair up with a braver friend.',
       ],
       after: [
         'Pray one of these verses before a conversation you are nervous about: <a href="/blog/bible-verses-about-evangelism">25 Bible verses about evangelism</a> has a whole section on courage.',
@@ -90,7 +90,7 @@ export default {
     },
     {
       q: 'What Bible verse helps with fear of sharing the Gospel?',
-      a: '2 Timothy 1:7 — "the Spirit God gave us does not make us timid, but gives us power, love and self-discipline" — and Isaiah 41:10, "So do not fear, for I am with you." Proverbs 29:25 warns that "fear of man will prove to be a snare."',
+      a: '2 Timothy 1:7 ("the Spirit God gave us does not make us timid, but gives us power, love and self-discipline"), and Isaiah 41:10, "So do not fear, for I am with you." Proverbs 29:25 warns that "fear of man will prove to be a snare."',
     },
     {
       q: 'What if I don\'t know what to say when sharing my faith?',

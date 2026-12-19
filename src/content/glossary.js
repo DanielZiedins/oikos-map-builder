@@ -8,13 +8,13 @@ export const glossary = [
     term: 'Oikos',
     slug: 'what-is-an-oikos',
     definition:
-      'The Greek word for household. In the New Testament it means a person’s whole circle of everyday relationships — family, friends, neighbours, coworkers and classmates — and it is the main way the Gospel spread in the early Church.',
+      'The Greek word for household. In the New Testament it means a person’s whole circle of everyday relationships (family, friends, neighbours, coworkers and classmates), and it is the main way the Gospel spread in the early Church.',
   },
   {
     term: 'Oikos Map',
     slug: 'what-is-an-oikos',
     definition:
-      'A simple visual list of the people in your oikos, used to pray for them by name, love them intentionally and take a next step with each one — pray, care, share or disciple.',
+      'A simple visual list of the people in your oikos, used to pray for them by name, love them intentionally and take a next step with each one: pray, care, share or disciple.',
   },
   {
     term: 'Person of peace',
@@ -26,7 +26,7 @@ export const glossary = [
     term: 'Evangelism',
     slug: 'what-is-evangelism',
     definition:
-      'Sharing the good news of Jesus — that He died for our sins and rose again — with people who do not yet know Him, and inviting them to trust and follow Him. From the Greek euangelion, "good news."',
+      'Sharing the good news of Jesus, that He died for our sins and rose again, with people who do not yet know Him, and inviting them to trust and follow Him. From the Greek euangelion, "good news."',
   },
   {
     term: 'Prayer walking',
@@ -38,7 +38,7 @@ export const glossary = [
     term: 'Oikos evangelism',
     slug: 'oikos-evangelism-early-church',
     definition:
-      'Sharing the Gospel through existing relationships and households rather than with strangers alone — the pattern of the book of Acts, where whole households came to faith together.',
+      'Sharing the Gospel through existing relationships and households rather than with strangers alone: the pattern of the book of Acts, where whole households came to faith together.',
   },
   {
     term: 'The Great Commission',
@@ -62,12 +62,12 @@ export const glossary = [
     term: 'Discipleship',
     slug: 'how-to-disciple-someone',
     definition:
-      'Helping someone follow Jesus and obey His teaching over time — reading Scripture together, praying, and learning to help others do the same (2 Timothy 2:2).',
+      'Helping someone follow Jesus and obey His teaching over time: reading Scripture together, praying, and learning to help others do the same (2 Timothy 2:2).',
   },
   {
     term: 'Unreached people group',
     slug: 'what-is-the-great-commission',
     definition:
-      'An ethnic or language group without enough followers of Jesus to reach the rest of that people without outside help. "All nations" in the Great Commission translates the Greek ethnē — peoples, not just countries.',
+      'An ethnic or language group without enough followers of Jesus to reach the rest of that people without outside help. "All nations" in the Great Commission translates the Greek ethnē: peoples, not just countries.',
   },
 ];

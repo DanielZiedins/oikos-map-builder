@@ -5,8 +5,8 @@
 
 export const conversationStarters = {
   care: [
-    'What has been the best part of your year so far — and the hardest?',
-    'How are you really doing — not the quick answer?',
+    'What has been the best part of your year so far, and the hardest?',
+    'How are you really doing, not the quick answer?',
     'What has been the heaviest part of this season?',
     'What would help most right now?',
     'Who is walking through this with you?',
@@ -16,7 +16,7 @@ export const conversationStarters = {
   share: [
     'Did you grow up with any kind of faith?',
     'Where are you at with God these days?',
-    'What do you think of Jesus — not the church, just Jesus Himself?',
+    'What do you think of Jesus, not the church, just Jesus Himself?',
     'Have you ever read any of the stories about Jesus for yourself?',
     'What gives you hope?',
     'Can I tell you how I came to faith?',

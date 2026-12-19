@@ -18,7 +18,7 @@ export default {
         "<strong>Then stop talking.</strong> Being genuinely listened to is rare enough to be startling.",
         "<strong>Remember and celebrate their good news.</strong> Put the interview, the scan, the birthday in your calendar.",
         "<strong>Offer the specific help,</strong> not the vague offer. \"I can pick the kids up Thursday\" beats \"let me know if you need anything.\"",
-        "<strong>Be useful with what you already have</strong> — a car, a drill, an afternoon, a skill.",
+        "<strong>Be useful with what you already have</strong>: a car, a drill, an afternoon, a skill.",
         "<strong>Apologise properly when you get it wrong.</strong> Watching a Christian repent well is its own kind of witness.",
         "<strong>Be consistent rather than intense.</strong> Show up for the eighth month, not just the first week.",
         "<strong>Include them.</strong> The barbecue, the walk, the group thing. Loneliness is the real epidemic.",
@@ -32,14 +32,14 @@ export default {
       "heading": "Why this is not manipulation",
       "paragraphs": [
         "A fair objection: is being kind in order to share the Gospel a form of bait?",
-        "It would be, if the kindness were conditional — if you stopped caring once it became clear they were not interested. The test is simple. Would you still bring the meal in ten years if they never changed their mind? If yes, it is love. If no, it was leverage, and they will work that out long before you do.",
+        "It would be, if the kindness were conditional, if you stopped caring once it became clear they were not interested. The test is simple. Would you still bring the meal in ten years if they never changed their mind? If yes, it is love. If no, it was leverage, and they will work that out long before you do.",
         "Care is not the entry fee for evangelism. It is part of the message."
       ]
     },
     {
       "heading": "This scales further than you think",
       "paragraphs": [
-        "What happens when a whole church does this on purpose, in one place, is worth seeing. <a href=\"https://www.loveonhamilton.com\" target=\"_blank\" rel=\"noopener\">Love on Hamilton</a> is a working example of a city adopted by its congregations, and <a href=\"https://www.kingdomresponse.com\" target=\"_blank\" rel=\"noopener\">Kingdom Response</a> is what this looks like at its most urgent — church-led relief when disaster hits.",
+        "What happens when a whole church does this on purpose, in one place, is worth seeing. <a href=\"https://www.loveonhamilton.com\" target=\"_blank\" rel=\"noopener\">Love on Hamilton</a> is a working example of a city adopted by its congregations, and <a href=\"https://www.kingdomresponse.com\" target=\"_blank\" rel=\"noopener\">Kingdom Response</a> is what this looks like at its most urgent: church-led relief when disaster hits.",
         "If you would rather not do it alone, the <a href=\"https://www.jesusfestival.app\" target=\"_blank\" rel=\"noopener\">Jesus Festival app</a> turns daily acts of kindness into something a whole community does together, and <a href=\"https://www.loveontheworld.com\" target=\"_blank\" rel=\"noopener\">Love on The World</a> will help you start a group where you live."
       ]
     },

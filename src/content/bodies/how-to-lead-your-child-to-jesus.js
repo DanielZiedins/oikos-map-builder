@@ -5,7 +5,7 @@
 
 export default {
   intro: [
-    'For many Christian parents, nothing matters more than their children knowing Jesus — and few things feel more intimidating to talk about. What if you say it wrong? What if you push too hard, or not enough?',
+    'For many Christian parents, nothing matters more than their children knowing Jesus, and few things feel more intimidating to talk about. What if you say it wrong? What if you push too hard, or not enough?',
     'Here is how to share the Gospel with your child simply and honestly, how to tell when they are ready to respond, what to say and pray, and how to keep growing their faith afterwards. Grandparents, aunts, uncles and godparents: this is for you too.',
   ],
   sections: [
@@ -23,7 +23,7 @@ export default {
         'Notice where it happens: at home, on the road, at bedtime, at breakfast. Not mainly in a formal lesson, but in ordinary moments. Timothy\'s faith, Paul says, <em>"first lived in your grandmother Lois and in your mother Eunice"</em> (2 Timothy 1:5), and he had known the Scriptures <em>"from infancy"</em> (2 Timothy 3:15).',
       ],
       list: [
-        'Pray with your children every day — at meals, at bedtime, when someone is sick.',
+        'Pray with your children every day, at meals, at bedtime, when someone is sick.',
         'Read Bible stories together and talk about what they show about God.',
         'Tell them your own story of meeting Jesus.',
         'Let them see you repent, forgive and ask forgiveness.',
@@ -36,8 +36,8 @@ export default {
         'Keep it simple, true and concrete. Children understand more than we think, but abstract words like "justification" will not help. Something like this, in your own words:',
       ],
       list: [
-        '<strong>God made you and loves you</strong> — more than anyone ever could (John 3:16).',
-        '<strong>Everyone has done wrong things</strong> — we call that sin — and sin separates us from God (Romans 3:23).',
+        '<strong>God made you and loves you</strong>: more than anyone ever could (John 3:16).',
+        '<strong>Everyone has done wrong things</strong>, we call that sin, and sin separates us from God (Romans 3:23).',
         '<strong>Jesus, God\'s Son, died on the cross</strong> to take the punishment for our sin, and then He came back to life.',
         '<strong>When we tell God we are sorry and trust Jesus</strong>, He forgives us, makes us part of His family, and is with us forever.',
       ],
@@ -63,7 +63,7 @@ export default {
     {
       heading: 'When your child wants to follow Jesus',
       paragraphs: [
-        'Talk it through gently, without pressure or a sense of performance. Ask them why they want to follow Jesus. Then pray together — they can pray in their own words, or you can offer a simple prayer for them to say after you if they would like:',
+        'Talk it through gently, without pressure or a sense of performance. Ask them why they want to follow Jesus. Then pray together: they can pray in their own words, or you can offer a simple prayer for them to say after you if they would like:',
       ],
       list: [
         '<em>Dear God, thank You for loving me.</em>',
@@ -87,7 +87,7 @@ export default {
       heading: 'After they say yes: growing a young disciple',
       list: [
         'Give them a children\'s Bible they can read on their own and ask them what they read.',
-        'Teach them to pray for their friends by name — kids can have an <a href="/blog/free-printable-oikos-map-template">Oikos Map</a> too, and the School and Friends circles fill up fast.',
+        'Teach them to pray for their friends by name: kids can have an <a href="/blog/free-printable-oikos-map-template">Oikos Map</a> too, and the School and Friends circles fill up fast.',
         'Involve them in serving: baking for a neighbour, helping at church, giving to people in need.',
         'Keep the conversation going for years. Teenagers need to own their faith, with room for real questions. <a href="/blog/how-to-share-your-faith-at-school">How to share your faith at school</a> is written for them.',
       ],

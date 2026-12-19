@@ -4,7 +4,7 @@
 
 export default {
   intro: [
-    'Prayer walking is exactly what it sounds like: walking through a neighbourhood, a campus, a workplace or a city, praying quietly for the people and places you pass. No sign, no megaphone, nothing anyone would notice — just a believer with their eyes open, talking to God about what they see.',
+    'Prayer walking is exactly what it sounds like: walking through a neighbourhood, a campus, a workplace or a city, praying quietly for the people and places you pass. No sign, no megaphone, nothing anyone would notice: just a believer with their eyes open, talking to God about what they see.',
     'It is one of the simplest ways to start loving a place on purpose, and it changes you as much as the street. Here is how to prayer walk, what to pray, and a 30-minute plan you can do this week.',
   ],
   sections: [
@@ -33,13 +33,13 @@ export default {
         'If you are not sure what to say, let the places prompt you:',
       ],
       list: [
-        '<strong>Homes</strong> — for marriages, children, people living alone, anyone who is sick or grieving. For each household to meet Jesus.',
-        '<strong>Schools</strong> — for teachers, students and the kids carrying things nobody knows about.',
-        '<strong>Businesses</strong> — for owners and staff, for honest work, for provision and good relationships.',
-        '<strong>Churches</strong> — every one you pass, not just yours. For unity and courage to reach the street they are on.',
-        '<strong>Parks and gathering places</strong> — for friendships to form, for safety, for people to find community.',
-        '<strong>Places of pain</strong> — clinics, shelters, bars, the corner where trouble happens. For peace, rescue and hope.',
-        '<strong>Yourself</strong> — for eyes to see a <a href="/blog/what-is-a-person-of-peace">person of peace</a> and the courage to love your actual neighbours.',
+        '<strong>Homes</strong>, for marriages, children, people living alone, anyone who is sick or grieving. For each household to meet Jesus.',
+        '<strong>Schools</strong>, for teachers, students and the kids carrying things nobody knows about.',
+        '<strong>Businesses</strong>, for owners and staff, for honest work, for provision and good relationships.',
+        '<strong>Churches</strong>: every one you pass, not just yours. For unity and courage to reach the street they are on.',
+        '<strong>Parks and gathering places</strong>, for friendships to form, for safety, for people to find community.',
+        '<strong>Places of pain</strong>: clinics, shelters, bars, the corner where trouble happens. For peace, rescue and hope.',
+        '<strong>Yourself</strong>, for eyes to see a <a href="/blog/what-is-a-person-of-peace">person of peace</a> and the courage to love your actual neighbours.',
       ],
       after: [
         'When you run out of words, pray Scripture. <em>"your kingdom come, your will be done, on earth as it is in heaven"</em> (Matthew 6:10) is a whole prayer walk in one line. <a href="/blog/bible-verses-to-pray-for-unsaved-loved-ones">These verses</a> work for streets as well as for people.',
@@ -51,7 +51,7 @@ export default {
         '<strong>Minutes 0–5: start where you are.</strong> Before you set off, thank God for your neighbourhood and ask Him to open your eyes. Invite the Holy Spirit to lead.',
         '<strong>Minutes 5–20: walk and pray.</strong> Pray for each home and place as you pass. Pause anywhere that stands out. Greet the people you meet.',
         '<strong>Minutes 20–25: pray for the people you know.</strong> As you head back, pray by name for the neighbours on your <a href="/#builder">Oikos Map</a>.',
-        '<strong>Minutes 25–30: listen and decide.</strong> Ask God for one practical next step — a note, a meal, an introduction, an invitation — and write it down.',
+        '<strong>Minutes 25–30: listen and decide.</strong> Ask God for one practical next step (a note, a meal, an introduction, an invitation), and write it down.',
       ],
       after: [
         'Do the same route weekly for a month and you will be amazed how differently you see it. If you would like help putting one together, Love on The World offers a free prayer-walk builder at <a href="https://www.loveontheworld.com" target="_blank" rel="noopener">LoveonTheWorld.com</a>.',
@@ -65,11 +65,11 @@ export default {
       list: [
         '<strong>Adopt the streets around your church</strong> and prayer walk them before a service or event.',
         '<strong>Split a neighbourhood into routes</strong> so pairs cover different streets, then meet back for coffee and share what you saw.',
-        '<strong>Walk a school or campus</strong> before the year starts (from public spaces — be respectful).',
+        '<strong>Walk a school or campus</strong> before the year starts (from public spaces: be respectful).',
         '<strong>Pair prayer with practical love:</strong> pick up litter as you go, or follow the walk with a free barbecue or a door-to-door offer to pray.',
       ],
       after: [
-        'For praying across a whole city — its schools, hospitals, leaders and churches — read <a href="/blog/praying-for-your-city">How to Pray for Your City</a>.',
+        'For praying across a whole city (its schools, hospitals, leaders and churches), read <a href="/blog/praying-for-your-city">How to Pray for Your City</a>.',
       ],
     },
     {
@@ -99,7 +99,7 @@ export default {
     },
     {
       q: 'What do you pray for on a prayer walk?',
-      a: 'Pray for the homes you pass — families, people living alone, the sick and grieving — and for schools, businesses, churches, parks and places of pain. Pray for people to meet Jesus, for peace and provision, and for your own eyes to see opportunities to love your neighbours.',
+      a: 'Pray for the homes you pass (families, people living alone, the sick and grieving), and for schools, businesses, churches, parks and places of pain. Pray for people to meet Jesus, for peace and provision, and for your own eyes to see opportunities to love your neighbours.',
     },
     {
       q: 'How long should a prayer walk be?',

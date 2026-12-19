@@ -120,7 +120,7 @@ export function LeadCapture({ compact = false, mapData = null, source = 'oikosma
         </p>
         <h3>{compact ? 'Walk the Oikos Journey with us.' : 'Start the Oikos Journey.'}</h3>
         <p>
-          Six short emails that take you through praying, caring, sharing, and discipling the people already around you —
+          Six short emails that take you through praying, caring, sharing, and discipling the people already around you,
           plus the starter kit to get going today.
         </p>
       </div>
@@ -179,7 +179,7 @@ export function LeadCapture({ compact = false, mapData = null, source = 'oikosma
       </button>
       <p className="lead-privacy">
         <ShieldCheck size={14} aria-hidden="true" />
-        No spam, ever. Your map stays private in your browser — we never see it.
+        No spam, ever. Your map stays private in your browser: we never see it.
       </p>
       <div aria-live="polite">{status === 'error' && <p className="form-status error">{errorMessage}</p>}</div>
     </form>

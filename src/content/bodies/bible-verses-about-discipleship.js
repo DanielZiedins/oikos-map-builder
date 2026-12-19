@@ -1,11 +1,11 @@
 // Body for /blog/bible-verses-about-discipleship. Every verse is NIV, word for
 // word, inside quotation marks; the "Takeaway" lines are commentary.
 
-const v = (ref, text, takeaway) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Takeaway: ${takeaway}`;
+const v = (ref, text, takeaway) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Takeaway: ${takeaway}`;
 
 export default {
   intro: [
-    'Jesus did not call people to attend something. He called them to follow Him — and then to help others do the same. The New Testament is full of what that looks like: the cost, the rhythm, the relationships and the promise.',
+    'Jesus did not call people to attend something. He called them to follow Him, and then to help others do the same. The New Testament is full of what that looks like: the cost, the rhythm, the relationships and the promise.',
     'Here are 25 Bible verses about discipleship and making disciples, grouped by theme, each with a one-line takeaway. Copy any verse to share it, or use them for a small-group study one week at a time.',
   ],
   sections: [
@@ -81,7 +81,7 @@ export default {
   faq: [
     {
       q: 'What does the Bible say about discipleship?',
-      a: 'The Bible describes discipleship as following Jesus (Matthew 4:19), denying yourself daily (Luke 9:23), holding to His teaching (John 8:31), loving one another (John 13:35) and bearing fruit (John 15:8) — and it calls every disciple to make disciples (Matthew 28:19–20; 2 Timothy 2:2).',
+      a: 'The Bible describes discipleship as following Jesus (Matthew 4:19), denying yourself daily (Luke 9:23), holding to His teaching (John 8:31), loving one another (John 13:35) and bearing fruit (John 15:8), and it calls every disciple to make disciples (Matthew 28:19–20; 2 Timothy 2:2).',
     },
     {
       q: 'What is the key verse for making disciples?',

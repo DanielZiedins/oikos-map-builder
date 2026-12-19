@@ -3,21 +3,21 @@
 
 export default {
   intro: [
-    'Many of the people you know spend hours a day online — scrolling, posting, messaging, gaming. Your group chats, comment sections and feeds are part of your <em>oikos</em> too. So how do you share your faith there without becoming the person everyone mutes?',
+    'Many of the people you know spend hours a day online: scrolling, posting, messaging, gaming. Your group chats, comment sections and feeds are part of your <em>oikos</em> too. So how do you share your faith there without becoming the person everyone mutes?',
     'Here is how to share your faith online and on social media in a way that is honest, kind and actually helps people: what to post, how to handle comments, when to move to a private conversation, and what to avoid.',
   ],
   sections: [
     {
       heading: 'Your digital oikos is real',
       paragraphs: [
-        'The people you message every week, the friends you game with, the old classmates who still like your posts — these are real relationships with real people, many of whom you would never otherwise talk to about God. Paul\'s instruction applies online as much as anywhere: <em>"Be wise in the way you act toward outsiders; make the most of every opportunity. Let your conversation be always full of grace, seasoned with salt, so that you may know how to answer everyone"</em> (Colossians 4:5–6).',
-        'Try adding a "digital" circle when you build your <a href="/#builder">Oikos Map</a> — the people you mostly know through screens.',
+        'The people you message every week, the friends you game with, the old classmates who still like your posts: these are real relationships with real people, many of whom you would never otherwise talk to about God. Paul\'s instruction applies online as much as anywhere: <em>"Be wise in the way you act toward outsiders; make the most of every opportunity. Let your conversation be always full of grace, seasoned with salt, so that you may know how to answer everyone"</em> (Colossians 4:5–6).',
+        'Try adding a "digital" circle when you build your <a href="/#builder">Oikos Map</a>: the people you mostly know through screens.',
       ],
     },
     {
       heading: 'What to post',
       list: [
-        '<strong>Your real life, including faith.</strong> Mention church, a verse that helped, or how prayer carried you through a hard week — the way you would mention anything else that matters to you.',
+        '<strong>Your real life, including faith.</strong> Mention church, a verse that helped, or how prayer carried you through a hard week: the way you would mention anything else that matters to you.',
         '<strong>Stories, not sermons.</strong> "Something happened this week that I can\'t stop thinking about…" lands far better than a lecture. <a href="/blog/how-to-share-your-testimony">Your testimony</a> can be a post.',
         '<strong>Honest struggle.</strong> People trust faith that admits pain more than faith that looks perfect.',
         '<strong>Good things.</strong> <em>"whatever is true, whatever is noble, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think about such things"</em> (Philippians 4:8). Share what is beautiful, not only what is outrageous.',
@@ -44,14 +44,14 @@ export default {
     {
       heading: 'Move deeper conversations to private messages',
       paragraphs: [
-        'Public posts start conversations; private ones go deep. When someone comments with a real question or shares something painful, reply warmly and then message them: "Thanks for sharing that — I\'d love to hear more if you want to chat." A voice note, a call or a coffee is better still.',
+        'Public posts start conversations; private ones go deep. When someone comments with a real question or shares something painful, reply warmly and then message them: "Thanks for sharing that: I\'d love to hear more if you want to chat." A voice note, a call or a coffee is better still.',
         'From there, the same principles as any friendship apply: listen, ask good questions (<a href="/blog/spiritual-conversation-starters">here are 30</a>), share your story, and follow up (<a href="/blog/how-to-follow-up-after-a-gospel-conversation">here is how</a>).',
       ],
     },
     {
       heading: 'Group chats, gaming and private spaces',
       list: [
-        '<strong>Be the encourager</strong> in your group chats — the person who remembers birthdays, checks in, and offers to pray.',
+        '<strong>Be the encourager</strong> in your group chats: the person who remembers birthdays, checks in, and offers to pray.',
         '<strong>Gaming friendships are friendships.</strong> Long sessions often lead to honest conversations; be ready when they do.',
         '<strong>Do not spam.</strong> Mass-forwarding verses or sermons to people who did not ask rarely helps.',
       ],
@@ -60,7 +60,7 @@ export default {
       heading: 'What to avoid',
       list: [
         '<strong>Outrage posting.</strong> Constant anger at culture rarely draws anyone toward Jesus.',
-        '<strong>Posting others\' stories without permission</strong> — especially testimonies, prayer requests or photos of people you serve.',
+        '<strong>Posting others\' stories without permission</strong>, especially testimonies, prayer requests or photos of people you serve.',
         '<strong>Performing.</strong> Posting about faith to look spiritual is the online version of praying on street corners to be seen (Matthew 6:5).',
         '<strong>Replacing real life.</strong> Online can open doors, but discipleship happens best face to face. Let screens lead to tables.',
       ],

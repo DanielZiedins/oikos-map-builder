@@ -3,7 +3,7 @@
 // uses single quotes); the "Send it" lines are commentary. No hotline numbers
 // or addresses: crisis details vary by country and must never be invented.
 
-const v = (ref, text, send) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Send it: ${send}`;
+const v = (ref, text, send) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Send it: ${send}`;
 
 export default {
   intro: [

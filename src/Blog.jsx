@@ -58,8 +58,8 @@ function JournalSignup({ compact = false }) {
         </p>
         <h2 id="journal-signup-title">Want the rest of this, one step at a time?</h2>
         <p className="lead-lede">
-          Six short emails over two weeks through the same rhythm these articles keep circling — <strong>pray, care,
-          share, disciple</strong> — plus the starter kit to begin today.
+          Six short emails over two weeks through the same rhythm these articles keep circling: <strong>pray, care,
+          share, disciple</strong>, plus the starter kit to begin today.
         </p>
         {compact ? null : <JourneyTimeline />}
       </div>
@@ -79,7 +79,7 @@ export const author = {
   thumb: '/assets/daniel-ziedins-founder-144.webp',
   role: 'Founder, Oikos Map',
   bio:
-    'Daniel builds free Kingdom tools and gives them away. He did not create the original Oikos Map — his aim is to make it easy to access and easy to share. He and his wife Katie serve with e3 Canada.',
+    'Daniel builds free Kingdom tools and gives them away. He did not create the original Oikos Map: his aim is to make it easy to access and easy to share. He and his wife Katie serve with e3 Canada.',
 };
 
 function AuthorByline({ date, readingTime, compact = false }) {
@@ -350,7 +350,7 @@ export function BlogIndex() {
             <span>already around you.</span>
           </h1>
           <p className="hero-lede">
-            Honest, useful writing on prayer, everyday evangelism, and discipleship. No guilt, no hype — just the next
+            Honest, useful writing on prayer, everyday evangelism, and discipleship. No guilt, no hype: just the next
             faithful step, explained clearly.
           </p>
         </div>
@@ -470,7 +470,7 @@ export function BlogIndex() {
           </p>
           <h2>Ready to put names to it?</h2>
           <p>
-            Reading about this helps. Writing the names down changes it. Build your Oikos Map in a couple of minutes — it
+            Reading about this helps. Writing the names down changes it. Build your Oikos Map in a couple of minutes: it
             saves privately in your own browser.
           </p>
           <a className="primary-action" href="/#builder">
@@ -518,7 +518,7 @@ function QuickAnswers({ faq }) {
 function ShareArticle({ post }) {
   const [copied, setCopied] = useState(false);
   const url = `https://www.oikosmap.com/blog/${post.slug}`;
-  const text = `${post.title} — by Daniel Ziedins`;
+  const text = `${post.title}, by Daniel Ziedins`;
   const enc = encodeURIComponent;
   // Decided after mount: the prerendered HTML cannot know the visitor's device.
   const [canNativeShare, setCanNativeShare] = useState(false);
@@ -569,7 +569,7 @@ function ShareArticle({ post }) {
     <aside className="share-article" aria-labelledby="share-article-title">
       <div>
         <p id="share-article-title" className="share-article-title">Know someone who needs this?</p>
-        <p className="share-article-note">Send it to one person today — that is how this travels.</p>
+        <p className="share-article-note">Send it to one person today, that is how this travels.</p>
       </div>
       <div className="share-article-actions">
         {canNativeShare ? (
@@ -626,7 +626,7 @@ function QuickStartMap({ slug }) {
       </p>
       <p>
         Write down five people you see regularly who do not yet follow Jesus. We will open your free Oikos Map with them
-        already on it — saved only on this device.
+        already on it: saved only on this device.
       </p>
       <form onSubmit={open} data-no-outbound>
         <div className="quick-start-fields">
@@ -734,7 +734,7 @@ function relatedPosts(post) {
 // Copy verse button. Added while rendering (not after mount), so the
 // prerendered HTML already has it and nothing shifts. The body data stays
 // untouched, so llms-full.txt and the crawler text are unchanged.
-const VERSE_ITEM = /^<strong>(?:[^<·]*·\s*)?([^<]*\d+:\d+[^<]*)<\/strong>\s*—\s*<em>"([^"]+)"<\/em>/;
+const VERSE_ITEM = /^<strong>(?:[^<·]*·\s*)?([^<]*\d+:\d+[^<]*)<\/strong>\s*[:—]\s*<em>"([^"]+)"<\/em>/;
 
 function withCopyVerse(item) {
   const match = item.match(VERSE_ITEM);
@@ -776,7 +776,7 @@ function useCopyVerse(slug) {
         }, 2200);
         return;
       }
-      const text = `\u201c${button.dataset.verse}\u201d \u2014 ${button.dataset.ref} (NIV)\nhttps://www.oikosmap.com/blog/${slug}`;
+      const text = `\u201c${button.dataset.verse}\u201d ${button.dataset.ref} (NIV)\nhttps://www.oikosmap.com/blog/${slug}`;
       let ok = false;
       try {
         await navigator.clipboard.writeText(text);

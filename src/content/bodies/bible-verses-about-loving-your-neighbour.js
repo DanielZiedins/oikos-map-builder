@@ -3,11 +3,11 @@
 // Items use the "<strong>Ref</strong> — <em>"text"</em>" shape so the journal
 // adds a Copy verse button to each.
 
-const v = (ref, text, live) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Live it: ${live}`;
+const v = (ref, text, live) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Live it: ${live}`;
 
 export default {
   intro: [
-    '"Love your neighbour as yourself" is one of the best-known lines in the Bible — and one of the hardest to live. It shows up in the law of Moses, in the teaching of Jesus, and again and again in the letters of the early church.',
+    '"Love your neighbour as yourself" is one of the best-known lines in the Bible, and one of the hardest to live. It shows up in the law of Moses, in the teaching of Jesus, and again and again in the letters of the early church.',
     'Here are 25 Bible verses about loving your neighbour, grouped by theme, each with one simple way to live it this week. Copy any verse to share it, or pray through one a day.',
   ],
   sections: [
@@ -65,7 +65,7 @@ export default {
     {
       heading: 'Put names to it',
       paragraphs: [
-        'Loving "my neighbours" in general is easy. Loving the actual people next door, at work and in your family is where it gets real. Write their names down on a <a href="/#builder">free Oikos Map</a> and pray for them by name — then use the "Live it" lines above, one at a time.',
+        'Loving "my neighbours" in general is easy. Loving the actual people next door, at work and in your family is where it gets real. Write their names down on a <a href="/#builder">free Oikos Map</a> and pray for them by name, then use the "Live it" lines above, one at a time.',
         'For ideas that do not feel forced, read <a href="/blog/evangelism-without-being-weird">Evangelism Without Being Weird: 12 Ways to Love Your Neighbour This Week</a>.',
       ],
     },

@@ -2,7 +2,7 @@
 // word, inside quotation marks (speech inside a verse uses single quotes); the
 // "Live it" lines are commentary.
 
-const v = (ref, text, live) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Live it: ${live}`;
+const v = (ref, text, live) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Live it: ${live}`;
 
 export default {
   intro: [

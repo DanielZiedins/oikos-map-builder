@@ -726,7 +726,7 @@ function StickyInvite() {
     <aside className="sticky-invite" role="complementary" aria-label="Oikos Journey invitation">
       <div>
         <strong>Want help actually praying through this map?</strong>
-        <span>Six short emails over two weeks — pray, care, share, disciple. Free, and you can leave any time.</span>
+        <span>Six short emails over two weeks: pray, care, share, disciple. Free, and you can leave any time.</span>
       </div>
       <div className="sticky-invite-actions">
         <a className="primary-action" href="#resources" onClick={dismiss}>
@@ -761,7 +761,7 @@ function BuilderInvite({ mapData }) {
         <CheckCircle2 size={22} aria-hidden="true" />
         <div>
           <strong>You are on the Oikos Journey.</strong>
-          <span>Keep building — the next email is already on its way.</span>
+          <span>Keep building: the next email is already on its way.</span>
         </div>
       </div>
     );
@@ -780,7 +780,7 @@ function BuilderInvite({ mapData }) {
             : 'Your map is ready for its first name. Want a guide?'}
         </h3>
         <p>
-          This is the point most people stall — the names are down, and then life gets loud. The Oikos Journey is six short
+          This is the point most people stall: the names are down, and then life gets loud. The Oikos Journey is six short
           emails over two weeks that walk you through praying for them, caring well, sharing your story, and helping them
           reach their own oikos.
         </p>
@@ -1274,14 +1274,14 @@ function PrayerReminder({ mapData }) {
       </p>
       <p className="prayer-reminder-copy">
         Add a five-minute daily event to your phone or computer calendar, with your first five names in it. Made on
-        this device — nothing is uploaded.
+        this device: nothing is uploaded.
       </p>
       <div className="prayer-reminder-row">
         <label htmlFor="prayer-reminder-time">Remind me at</label>
         <input id="prayer-reminder-time" type="time" value={time} onChange={(event) => setTime(event.target.value)} />
         <button type="button" onClick={addReminder} disabled={!mapData.people.length}>
           <CalendarPlus size={16} aria-hidden="true" />
-          {done ? 'Downloaded — open it' : 'Add to calendar'}
+          {done ? 'Downloaded: open it' : 'Add to calendar'}
         </button>
       </div>
       {done ? (
@@ -1417,7 +1417,7 @@ function KingdomNetwork() {
         </p>
         <h2 id="network-title">You are not doing this alone.</h2>
         <p>
-          This map is one small piece of a wider family of free tools, communities, and initiatives — all aimed at the same
+          This map is one small piece of a wider family of free tools, communities, and initiatives, all aimed at the same
           thing. Wherever your next step is, there is probably a door here for it.
         </p>
       </div>
@@ -1487,7 +1487,7 @@ const growthAreas = [
     title: 'Spirit',
     body: 'Abide in Jesus, learn to hear His voice, and live from intimacy instead of striving.',
     verse: { text: 'I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing.', ref: 'John 15:5' },
-    practices: ['Ten unhurried minutes in a Gospel each morning', 'Pray through your Oikos Map by name', 'One sabbath rhythm a week — a real stop'],
+    practices: ['Ten unhurried minutes in a Gospel each morning', 'Pray through your Oikos Map by name', 'One sabbath rhythm a week: a real stop'],
   },
   {
     title: 'Mind',
@@ -1499,7 +1499,7 @@ const growthAreas = [
     title: 'Body',
     body: 'Treat health, energy, and discipline as stewardship for the assignment.',
     verse: { text: 'You are not your own; you were bought at a price. Therefore honor God with your bodies.', ref: '1 Corinthians 6:19–20' },
-    practices: ['Protect your sleep like an appointment', 'Move every day — a walk counts, and a prayer walk counts twice', 'Eat and rest as someone with a calling to carry'],
+    practices: ['Protect your sleep like an appointment', 'Move every day: a walk counts, and a prayer walk counts twice', 'Eat and rest as someone with a calling to carry'],
   },
   {
     title: 'Purpose',
@@ -1520,7 +1520,7 @@ export const growthFaq = [
   {
     question: 'What is Kingdom personal growth?',
     answer:
-      'Kingdom personal growth is becoming more like Jesus in every part of life — spirit, mind, body and purpose — as an act of stewardship rather than self-improvement. Luke 2:52 says Jesus himself "grew in wisdom and stature, and in favor with God and man."',
+      'Kingdom personal growth is becoming more like Jesus in every part of life (spirit, mind, body and purpose), as an act of stewardship rather than self-improvement. Luke 2:52 says Jesus himself "grew in wisdom and stature, and in favor with God and man."',
   },
   {
     question: 'How is Christian personal growth different from self-help?',
@@ -1535,7 +1535,7 @@ export const growthFaq = [
   {
     question: 'Where should I start?',
     answer:
-      'Start small and daily: ten minutes in a Gospel, praying for five people by name, protecting your sleep, and one act of care each week. Then grow with others — the I Am Reborn community exists for exactly that.',
+      'Start small and daily: ten minutes in a Gospel, praying for five people by name, protecting your sleep, and one act of care each week. Then grow with others: the I Am Reborn community exists for exactly that.',
   },
 ];
 
@@ -1595,7 +1595,7 @@ function GrowthPage() {
         <p>
           Even Jesus grew: <em>"And Jesus grew in wisdom and stature, and in favor with God and man"</em> (Luke 2:52).
           That one verse covers the mind, the body, the spirit and relationships. Growth is not a detour from the
-          Great Commission — it is how ordinary people become able to carry it for a lifetime instead of a season.
+          Great Commission: it is how ordinary people become able to carry it for a lifetime instead of a season.
         </p>
         <p>
           The people on your <a href="/">Oikos Map</a> are watching how you live long before they listen to what you
@@ -1782,7 +1782,7 @@ function ConnectPage() {
           <p>
             Your oikos is the people already in your world. When you are ready to
             go further, this live map shows real evangelism and outreach groups
-            you can join — anywhere in the world.
+            you can join: anywhere in the world.
           </p>
         </div>
         <div className="outreach-map-frame">
@@ -1791,7 +1791,7 @@ function ConnectPage() {
             loading="lazy"
             allow="geolocation"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Love on The World — outreach groups you can join"
+            title="Love on The World: outreach groups you can join"
           />
         </div>
         <p className="outreach-map-note">
@@ -1799,7 +1799,7 @@ function ConnectPage() {
           <a href="https://www.evangelize.world" target="_blank" rel="noopener">
             Evangelize.World
           </a>
-          {" "}— the shared map for the whole network.
+          {", "}the shared map for the whole network.
         </p>
       </section>
 
@@ -1862,7 +1862,7 @@ function ConnectPage() {
             <strong>100 multiplying outreach groups around the world</strong>.
           </p>
           <p>
-            Some go, some pray, some send — and Scripture says every one of them shares in the fruit. You can stand with
+            Some go, some pray, some send, and Scripture says every one of them shares in the fruit. You can stand with
             them today.
           </p>
         </div>
@@ -1894,7 +1894,7 @@ function ConnectPage() {
           </p>
           <h2 id="connect-resources-title">Get encouragement and next steps for mission.</h2>
           <p className="lead-lede">
-            Six short emails over two weeks through the rhythm of <strong>pray, care, share, disciple</strong> — then the
+            Six short emails over two weeks through the rhythm of <strong>pray, care, share, disciple</strong>, then the
             bigger picture of what God is doing and where you fit in it.
           </p>
           <JourneyTimeline />
@@ -2274,7 +2274,7 @@ function WhyTeaser() {
         <h2 id="why-title">A name on your map can become an encounter.</h2>
         <p>
           The Gospel is spreading, but the mission is still unfinished. An Oikos Map helps ordinary believers turn
-          compassion into prayer, friendship, testimony, and discipleship — starting with the people already around them.
+          compassion into prayer, friendship, testimony, and discipleship: starting with the people already around them.
         </p>
         <div className="why-actions">
           <a className="primary-action" href="/about">
@@ -2315,7 +2315,7 @@ function NetworkTeaser() {
         </p>
         <h2 id="network-teaser-title">You are not doing this alone.</h2>
         <p>
-          This map is one small piece of a family of {total} free tools, communities, and initiatives — all aimed at the
+          This map is one small piece of a family of {total} free tools, communities, and initiatives, all aimed at the
           same thing. Wherever your next step is, there is probably a door here for it.
         </p>
       </div>
@@ -2557,7 +2557,7 @@ function AboutPage() {
         </p>
         <h1>Why an Oikos Map?</h1>
         <p className="hero-lede">
-          Oikos is the New Testament word for household — the family, friends, coworkers, classmates, and neighbours
+          Oikos is the New Testament word for household: the family, friends, coworkers, classmates, and neighbours
           already in your everyday world. This page is the why: the rhythm the map is built on, the vision behind it,
           the bigger mission it serves, and the next steps when you are ready to move toward people in love.
         </p>
@@ -2605,7 +2605,7 @@ function FaqPage() {
         <h1>Oikos Map, explained.</h1>
         <p className="hero-lede">
           Short, honest answers about the tool, your privacy, and how to use the map with your church or group. For the
-          words behind the map — oikos, person of peace, the Great Commission — see the{' '}
+          words behind the map (oikos, person of peace, the Great Commission), see the{' '}
           <a href="/blog#key-terms">key terms</a> in the journal.
         </p>
       </section>
@@ -2645,8 +2645,8 @@ function NetworkPage() {
         <h1>The Kingdom network behind Oikos Map.</h1>
         <p className="hero-lede">
           Oikos Map is one of {total} free tools, communities, and initiatives built and given away by the same family,
-          all aimed at one thing: His Kingdom come. Wherever your next step is — going on mission, growing deeper,
-          gathering people, or shaping culture — there is a door here for it.
+          all aimed at one thing: His Kingdom come. Wherever your next step is: going on mission, growing deeper,
+          gathering people, or shaping culture: there is a door here for it.
         </p>
       </section>
       <KingdomNetwork />
@@ -3638,13 +3638,13 @@ function App() {
           </p>
           <h2 id="resources-title">A map is a good start. Then comes the walk.</h2>
           <p className="lead-lede">
-            Most of us do not need more information — we need someone walking beside us. So over two weeks we will send you
+            Most of us do not need more information: we need someone walking beside us. So over two weeks we will send you
             six short emails through the rhythm this whole map is built on: <strong>pray, care, share, disciple</strong>.
           </p>
           <p className="lead-lede">
             No guilt, no pressure, no fundraising. Just encouragement, honest next steps, and the reminder that keeps all of
             this in proportion: <strong>one plants, another waters, God makes it grow.</strong> You are not carrying the
-            mission — you are playing your part in it.
+            mission: you are playing your part in it.
           </p>
           <JourneyTimeline />
         </div>
@@ -3790,7 +3790,7 @@ function OikosSvg({ mapData, layout, selectedId, setSelectedId, svgRef, compact 
             // Starts with the visible text exactly as shown (name, then stage, no
             // punctuation between) so voice-control users can say what they see
             // (WCAG 2.5.3).
-            aria-label={`${person.name} ${stageLabel} — edit`}
+            aria-label={`${person.name} ${stageLabel}: edit`}
           >
             <circle r={radius + 9} fill={isSelected ? '#171310' : '#ffffff'} opacity={isSelected ? 1 : 0.78} />
             <circle r={radius} fill={group.color} />

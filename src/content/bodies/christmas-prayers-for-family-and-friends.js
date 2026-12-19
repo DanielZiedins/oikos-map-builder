@@ -3,7 +3,7 @@
 // quotes). The prayers are original and use [name], which the journal fills
 // in when the reader types a name at the top of the article.
 
-const p = (ref, text, prayer) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Pray: <em>${prayer}</em>`;
+const p = (ref, text, prayer) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Pray: <em>${prayer}</em>`;
 
 export default {
   intro: [

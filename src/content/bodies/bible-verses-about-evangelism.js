@@ -1,11 +1,11 @@
 // Body for /blog/bible-verses-about-evangelism. Every verse is NIV, word for
 // word, inside quotation marks; the "Takeaway" lines are commentary.
 
-const v = (ref, text, takeaway) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Takeaway: ${takeaway}`;
+const v = (ref, text, takeaway) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Takeaway: ${takeaway}`;
 
 export default {
   intro: [
-    'If you have ever felt nervous about sharing your faith, you are in good company — and the Bible has a lot to say to you. It tells you why evangelism matters, what the message is, where courage comes from, how to speak with grace, and who actually makes the seed grow.',
+    'If you have ever felt nervous about sharing your faith, you are in good company, and the Bible has a lot to say to you. It tells you why evangelism matters, what the message is, where courage comes from, how to speak with grace, and who actually makes the seed grow.',
     'Here are 25 Bible verses about evangelism and sharing your faith, grouped by theme, each with a one-line takeaway. Read one a day, memorise a few, or pray through them before a conversation you are nervous about.',
   ],
   sections: [
@@ -14,7 +14,7 @@ export default {
       list: [
         v('Matthew 28:19–20', 'Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey everything I have commanded you. And surely I am with you always, to the very end of the age.', 'The command comes with a promise. You never go alone.'),
         v('Mark 16:15', 'Go into all the world and preach the gospel to all creation.', 'No place and no person is outside the reach of the good news.'),
-        v('Acts 1:8', 'But you will receive power when the Holy Spirit comes on you; and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.', 'Start in your own "Jerusalem" — the people already around you.'),
+        v('Acts 1:8', 'But you will receive power when the Holy Spirit comes on you; and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.', 'Start in your own "Jerusalem": the people already around you.'),
       ],
       after: ['More on these in <a href="/blog/what-is-the-great-commission">What Is the Great Commission?</a>'],
     },
@@ -48,7 +48,7 @@ export default {
     {
       heading: 'For wisdom and gentleness',
       list: [
-        v('1 Peter 3:15', 'But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect,', 'Be ready — and be kind. Both matter.'),
+        v('1 Peter 3:15', 'But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect,', 'Be ready, and be kind. Both matter.'),
         v('Colossians 4:5–6', 'Be wise in the way you act toward outsiders; make the most of every opportunity. Let your conversation be always full of grace, seasoned with salt, so that you may know how to answer everyone.', 'Grace first, and a little salt.'),
         v('Matthew 10:16', 'I am sending you out like sheep among wolves. Therefore be as shrewd as snakes and as innocent as doves.', 'Wise about timing and context; pure in motive.'),
       ],
@@ -57,7 +57,7 @@ export default {
     {
       heading: 'For sowing, waiting and harvest',
       list: [
-        v('Matthew 9:37–38', 'Then he said to his disciples, \'The harvest is plentiful but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into his harvest field.\'', 'The problem is never the harvest. Pray for workers — and be one.'),
+        v('Matthew 9:37–38', 'Then he said to his disciples, \'The harvest is plentiful but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into his harvest field.\'', 'The problem is never the harvest. Pray for workers, and be one.'),
         v('1 Corinthians 3:6', 'I planted the seed, Apollos watered it, but God has been making it grow.', 'Your part is faithfulness. Growth is God\'s.'),
         v('Isaiah 55:11', 'so is my word that goes out from my mouth: It will not return to me empty, but will accomplish what I desire and achieve the purpose for which I sent it.', 'No true word about Jesus is wasted.'),
         v('Galatians 6:9', 'Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.', 'Keep going. The proper time is coming.'),
@@ -77,14 +77,14 @@ export default {
         v('Romans 10:15', 'And how can anyone preach unless they are sent? As it is written: \'How beautiful are the feet of those who bring good news!\'', 'Going and sending are one work. Both are beautiful.'),
       ],
       after: [
-        'Not everyone goes far, but everyone can help the Gospel go further — <a href="/blog/plunder-hell-populate-heaven">Plunder Hell, Populate Heaven</a> explains how.',
+        'Not everyone goes far, but everyone can help the Gospel go further: <a href="/blog/plunder-hell-populate-heaven">Plunder Hell, Populate Heaven</a> explains how.',
       ],
     },
     {
       heading: 'How to use these verses',
       list: [
         '<strong>Memorise three.</strong> Romans 1:16, 1 Peter 3:15 and 1 Corinthians 3:6 cover confidence, readiness and rest.',
-        '<strong>Pray one before a conversation</strong> you are nervous about — Acts 4:31 and Ephesians 6:19 are prayers for boldness.',
+        '<strong>Pray one before a conversation</strong> you are nervous about: Acts 4:31 and Ephesians 6:19 are prayers for boldness.',
         '<strong>Pair them with names.</strong> Put five people on your <a href="/#builder">Oikos Map</a> and pray for them using <a href="/blog/bible-verses-to-pray-for-unsaved-loved-ones">these 23 verses</a>.',
         '<strong>Share them in a group.</strong> One verse a week makes a simple small-group series on sharing faith.',
       ],
@@ -99,7 +99,7 @@ export default {
   faq: [
     {
       q: 'What does the Bible say about evangelism?',
-      a: 'The Bible commands believers to share the good news (Matthew 28:19–20, Mark 16:15), explains why it matters — people cannot believe in someone they have not heard of (Romans 10:14) — and promises power from the Holy Spirit (Acts 1:8). It calls for gentleness and respect (1 Peter 3:15) and reminds us that God gives the growth (1 Corinthians 3:6).',
+      a: 'The Bible commands believers to share the good news (Matthew 28:19–20, Mark 16:15), explains why it matters, people cannot believe in someone they have not heard of (Romans 10:14), and promises power from the Holy Spirit (Acts 1:8). It calls for gentleness and respect (1 Peter 3:15) and reminds us that God gives the growth (1 Corinthians 3:6).',
     },
     {
       q: 'What is the most important Bible verse about evangelism?',

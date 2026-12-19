@@ -104,7 +104,7 @@ const bodies = {
 // Fail the build rather than silently shipping an article with no body.
 const orphans = postsMeta.filter((meta) => !bodies[meta.slug]).map((meta) => meta.slug);
 if (orphans.length) {
-  throw new Error(`posts.js: no body module for ${orphans.join(', ')} — add src/content/bodies/<slug>.js`);
+  throw new Error(`posts.js: no body module for ${orphans.join(', ')}: add src/content/bodies/<slug>.js`);
 }
 
 export const posts = postsMeta.map((meta) => ({ ...meta, ...bodies[meta.slug] }));

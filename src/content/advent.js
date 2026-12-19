@@ -8,7 +8,7 @@ export const adventWeeks = [
   { id: 'hope', label: 'Week one: Hope', days: [1, 7] },
   { id: 'peace', label: 'Week two: Peace', days: [8, 14] },
   { id: 'joy', label: 'Week three: Joy', days: [15, 21] },
-  { id: 'love', label: 'Week four: Love — and Christmas', days: [22, 25] },
+  { id: 'love', label: 'Week four: Love, and Christmas', days: [22, 25] },
 ];
 
 export const adventDays = [
@@ -76,7 +76,7 @@ export const adventDays = [
     day: 11,
     ref: 'Romans 5:1',
     text: 'Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ,',
-    prayer: 'Bring them peace with You — not just a quiet holiday.',
+    prayer: 'Bring them peace with You, not just a quiet holiday.',
   },
   {
     day: 12,
@@ -94,7 +94,7 @@ export const adventDays = [
     day: 14,
     ref: 'Colossians 4:3',
     text: 'And pray for us, too, that God may open a door for our message, so that we may proclaim the mystery of Christ, for which I am in chains.',
-    prayer: 'Open one door this week — a question, an invitation, a quiet moment.',
+    prayer: 'Open one door this week: a question, an invitation, a quiet moment.',
   },
   {
     day: 15,
@@ -112,7 +112,7 @@ export const adventDays = [
     day: 17,
     ref: 'Romans 2:4',
     text: 'Or do you show contempt for the riches of his kindness, forbearance and patience, not realizing that God’s kindness is intended to lead you to repentance?',
-    prayer: 'Let them notice Your kindness — and let some of it come through me.',
+    prayer: 'Let them notice Your kindness, and let some of it come through me.',
   },
   {
     day: 18,
@@ -124,7 +124,7 @@ export const adventDays = [
     day: 19,
     ref: 'Matthew 9:38',
     text: 'Ask the Lord of the harvest, therefore, to send out workers into his harvest field.',
-    prayer: 'Send someone to each of them this Christmas — and make me willing.',
+    prayer: 'Send someone to each of them this Christmas, and make me willing.',
   },
   {
     day: 20,

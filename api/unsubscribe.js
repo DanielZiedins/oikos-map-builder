@@ -57,7 +57,7 @@ export default async function handler(request, response) {
         title: 'Unsubscribe link not recognised',
         heading: 'That link is not valid',
         tone: 'error',
-        body: '<p>This unsubscribe link looks incomplete. If you copied it from an email, please try clicking the link directly instead — or simply reply to any of our emails and we will remove you right away.</p>',
+        body: '<p>This unsubscribe link looks incomplete. If you copied it from an email, please try clicking the link directly instead, or simply reply to any of our emails and we will remove you right away.</p>',
       }),
     );
   }
@@ -74,7 +74,7 @@ export default async function handler(request, response) {
         title: 'Unsubscribe unavailable',
         heading: 'We cannot process that right now',
         tone: 'error',
-        body: '<p>Something is misconfigured on our side. Please reply to any of our emails and we will unsubscribe you manually — sorry for the inconvenience.</p>',
+        body: '<p>Something is misconfigured on our side. Please reply to any of our emails and we will unsubscribe you manually: sorry for the inconvenience.</p>',
       }),
     );
   }
@@ -119,12 +119,12 @@ export default async function handler(request, response) {
       200,
       page({
         title: 'Unsubscribed',
-        heading: 'Done — you are unsubscribed',
+        heading: 'Done: you are unsubscribed',
         body: `<p>We have removed <strong>${String(row.email)
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')}</strong> and cancelled any emails still queued for you.</p>
-        <p>The Oikos Map itself stays completely free to use, and your map lives privately in your own browser — nothing about this changes that. Thank you for the time you gave it.</p>`,
+        <p>The Oikos Map itself stays completely free to use, and your map lives privately in your own browser: nothing about this changes that. Thank you for the time you gave it.</p>`,
       }),
     );
   } catch {

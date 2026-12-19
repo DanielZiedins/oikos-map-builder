@@ -4,7 +4,7 @@
 
 export default {
   intro: [
-    'School might be the hardest place to be a Christian — and the place where you have the most influence. You are with the same people every day, for years. You know what they are going through. And they are watching how you handle it all.',
+    'School might be the hardest place to be a Christian, and the place where you have the most influence. You are with the same people every day, for years. You know what they are going through. And they are watching how you handle it all.',
     'This is for Christian students in high school or college who want to share their faith without being preachy, losing friends or getting weird. Here is how to live it, talk about it, and help your classmates meet Jesus.',
   ],
   sections: [
@@ -18,8 +18,8 @@ export default {
     {
       heading: 'Your school is your mission field',
       paragraphs: [
-        'Your classmates, teammates and friends are your <em>oikos</em> — the people God has placed around you. There may be people at your school who will only ever hear about Jesus from someone their own age. That someone could be you.',
-        'Start by writing their names down. The School and Friends circles on an <a href="/#builder">Oikos Map</a> fill up fast, or <a href="/blog/free-printable-oikos-map-template">print a paper one</a> for your locker or binder. Then pray for five of them every day — <a href="/blog/bible-verses-to-pray-for-unsaved-loved-ones">here are 23 verses</a> to help.',
+        'Your classmates, teammates and friends are your <em>oikos</em>: the people God has placed around you. There may be people at your school who will only ever hear about Jesus from someone their own age. That someone could be you.',
+        'Start by writing their names down. The School and Friends circles on an <a href="/#builder">Oikos Map</a> fill up fast, or <a href="/blog/free-printable-oikos-map-template">print a paper one</a> for your locker or binder. Then pray for five of them every day: <a href="/blog/bible-verses-to-pray-for-unsaved-loved-ones">here are 23 verses</a> to help.',
       ],
     },
     {
@@ -29,19 +29,19 @@ export default {
       ],
       list: [
         '<strong>Be kind to the people others ignore.</strong> Sit with the new student. Include people.',
-        '<strong>Be honest</strong> — on tests, with teachers, with friends.',
+        '<strong>Be honest</strong>, on tests, with teachers, with friends.',
         '<strong>Watch your words</strong>, in person and online. Gossip ruins a witness fast.',
         '<strong>Be a good friend in hard times.</strong> When someone is struggling, show up.',
         '<strong>Own your mistakes.</strong> You will mess up. An honest apology says more about Jesus than pretending to be perfect.',
       ],
     },
     {
-      heading: 'Then talk about it — naturally',
+      heading: 'Then talk about it: naturally',
       paragraphs: [
         'Living it is not enough on its own; at some point people need to hear why you live this way. The good news is, at school there are natural openings almost every week:',
       ],
       list: [
-        '<strong>When someone asks what you did on the weekend,</strong> mention youth group or church like it is normal — because it is.',
+        '<strong>When someone asks what you did on the weekend,</strong> mention youth group or church like it is normal, because it is.',
         '<strong>When a friend is stressed</strong> about exams, family or a breakup, ask, "Can I pray for you?" Most people say yes.',
         '<strong>When faith comes up in class,</strong> answer respectfully and honestly. You do not need to win the debate.',
         '<strong>When someone asks why you believe,</strong> tell your story. <a href="/blog/how-to-share-your-testimony">How to share your testimony in three minutes.</a>',
@@ -58,7 +58,7 @@ export default {
       ],
       list: [
         'Youth group, a Friday night event, or a camp.',
-        'A Christian club or lunchtime prayer group at school, if your school has one or allows students to start one — check your school\'s rules for student clubs.',
+        'A Christian club or lunchtime prayer group at school, if your school has one or allows students to start one: check your school\'s rules for student clubs.',
         'A festival or concert. <a href="https://www.jesusfestival.ca" target="_blank" rel="noopener">Jesus Festival</a> in Hamilton is a free, family-friendly weekend you can bring friends to.',
         'Your own small group: a few friends reading the stories of Jesus together. <a href="/blog/how-to-start-a-bible-study-with-friends">Here is how to start one.</a>',
       ],
@@ -91,7 +91,7 @@ export default {
     {
       heading: 'Heading to college or university?',
       paragraphs: [
-        'The first few weeks of a new campus are the most open season of the year — everyone is looking for friends and figuring out who they are. Find a campus ministry or a local church in your first month, make your faith known early, and map the people on your floor, in your classes and on your team. Many students who never thought about God start asking questions in their first year away from home.',
+        'The first few weeks of a new campus are the most open season of the year: everyone is looking for friends and figuring out who they are. Find a campus ministry or a local church in your first month, make your faith known early, and map the people on your floor, in your classes and on your team. Many students who never thought about God start asking questions in their first year away from home.',
       ],
     },
   ],
@@ -104,7 +104,7 @@ export default {
   faq: [
     {
       q: 'How can I share my faith at school without being preachy?',
-      a: 'Live it first — kindness, honesty and good friendship — then talk about it naturally: mention church like it is normal, offer to pray for friends who are stressed, ask good questions, and share your own story when someone asks why you believe. Do it "with gentleness and respect" (1 Peter 3:15).',
+      a: 'Live it first (kindness, honesty and good friendship), then talk about it naturally: mention church like it is normal, offer to pray for friends who are stressed, ask good questions, and share your own story when someone asks why you believe. Do it "with gentleness and respect" (1 Peter 3:15).',
     },
     {
       q: 'Am I too young to share the Gospel?',

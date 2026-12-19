@@ -17,7 +17,7 @@ export const postsMeta = [
     slug: "how-to-pray-for-unsaved-family-and-friends",
     order: 2,
     title: "How to Pray for Unsaved Family and Friends (A Simple Daily Rhythm)",
-    description: "A five-minute daily rhythm for praying by name for the people you love who do not yet follow Jesus — including what to pray when it has been years.",
+    description: "A five-minute daily rhythm for praying by name for the people you love who do not yet follow Jesus, including what to pray when it has been years.",
     date: "2026-07-30",
     readingTime: "4 min read",
     tags: ["Prayer", "Oikos", "Family"],
@@ -28,7 +28,7 @@ export const postsMeta = [
     slug: "how-to-share-your-testimony",
     order: 4,
     title: "How to Share Your Testimony in Three Minutes",
-    description: "A simple three-part framework for telling your story of coming to faith — clearly, honestly, and short enough that people actually listen.",
+    description: "A simple three-part framework for telling your story of coming to faith: clearly, honestly, and short enough that people actually listen.",
     date: "2026-07-30",
     readingTime: "3 min read",
     tags: ["Share", "Evangelism", "Practical"],
@@ -39,7 +39,7 @@ export const postsMeta = [
     slug: "evangelism-without-being-weird",
     order: 3,
     title: "Evangelism Without Being Weird: 12 Ways to Love Your Neighbour This Week",
-    description: "Twelve ordinary, non-awkward ways to move toward the people around you — the practical middle ground between praying for someone and preaching at them.",
+    description: "Twelve ordinary, non-awkward ways to move toward the people around you: the practical middle ground between praying for someone and preaching at them.",
     date: "2026-07-30",
     readingTime: "3 min read",
     tags: ["Care", "Practical", "Evangelism"],
@@ -50,7 +50,7 @@ export const postsMeta = [
     slug: "oikos-evangelism-early-church",
     order: 5,
     title: "Oikos Evangelism: How the Early Church Actually Grew",
-    description: "The early Church grew from a few thousand to millions without buildings, budgets, or public platforms. Households were the engine — and the method still works.",
+    description: "The early Church grew from a few thousand to millions without buildings, budgets, or public platforms. Households were the engine, and the method still works.",
     date: "2026-07-30",
     readingTime: "4 min read",
     tags: ["Foundations", "Oikos", "Discipleship"],
@@ -99,13 +99,13 @@ export const postsMeta = [
     order: 9,
     title: "How to Disciple Someone When You Do Not Feel Qualified",
     description:
-      "You do not need a seminary degree to disciple someone — you need to be about a step ahead and willing to be honest. A simple, repeatable pattern anyone can use.",
+      "You do not need a seminary degree to disciple someone: you need to be about a step ahead and willing to be honest. A simple, repeatable pattern anyone can use.",
     date: "2026-09-24",
     readingTime: "4 min read",
     tags: ["Discipleship", "Practical", "Foundations"],
     kicker: "Step four · Disciple",
     excerpt:
-      "Almost everyone who has ever discipled anyone felt unqualified at the time. That feeling is not a disqualification — it is the normal starting condition.",
+      "Almost everyone who has ever discipled anyone felt unqualified at the time. That feeling is not a disqualification: it is the normal starting condition.",
   },
   {
     slug: "praying-for-your-city",
@@ -125,33 +125,33 @@ export const postsMeta = [
     order: 11,
     title: "Plunder Hell, Populate Heaven: Your Part in Sending the Gospel",
     description:
-      "Your Oikos Map is your front line — but the Great Commission also needs people who send. A biblical call to go, pray and give, and an invitation to partner with Daniel and Katie Ziedins through e3 Canada.",
+      "Your Oikos Map is your front line, but the Great Commission also needs people who send. A biblical call to go, pray and give, and an invitation to partner with Daniel and Katie Ziedins through e3 Canada.",
     date: "2026-10-05",
     readingTime: "5 min read",
     tags: ["Send", "Foundations", "Prayer"],
     kicker: "Beyond your oikos · Send",
     excerpt:
-      "Nobody reaches the nations alone. Some go, some pray, some send — and Scripture says every one of them shares the same reward.",
+      "Nobody reaches the nations alone. Some go, some pray, some send, and Scripture says every one of them shares the same reward.",
   },
   {
     slug: "from-hamilton-to-the-nations",
     order: 12,
     title: "From Hamilton's Streets to the Nations: What 12 Years of Saying Yes Has Built",
     description:
-      "How a weekly street outreach in Hamilton grew into Love on The World in 12 cities, Jesus Festival and SIX33 — and how you can partner with Daniel and Katie Ziedins through e3 Canada.",
+      "How a weekly street outreach in Hamilton grew into Love on The World in 12 cities, Jesus Festival and SIX33, and how you can partner with Daniel and Katie Ziedins through e3 Canada.",
     date: "2026-10-06",
     readingTime: "6 min read",
     tags: ["Send", "Foundations", "Evangelism"],
     kicker: "Beyond your oikos · Send",
     excerpt:
-      "It started as one night on one street in one city. Twelve years later, here is what God has done with a small yes — and where it goes next.",
+      "It started as one night on one street in one city. Twelve years later, here is what God has done with a small yes, and where it goes next.",
   },
   {
     slug: "bible-verses-to-pray-for-unsaved-loved-ones",
     order: 13,
     title: "23 Bible Verses to Pray Over Unsaved Family and Friends (With a Prayer for Each)",
     description:
-      "Scripture to pray for unsaved loved ones, grouped by what you are asking God for — open eyes, a soft heart, freedom, an open door — each with a short prayer you can say with their name in it.",
+      "Scripture to pray for unsaved loved ones, grouped by what you are asking God for (open eyes, a soft heart, freedom, an open door), each with a short prayer you can say with their name in it.",
     date: "2026-10-07",
     readingTime: "8 min read",
     tags: ["Prayer", "Family", "Scripture"],
@@ -170,7 +170,7 @@ export const postsMeta = [
     tags: ["Share", "Evangelism", "Practical"],
     kicker: "Step three · Share",
     excerpt:
-      "Most Christians have never led anyone to Jesus — not because they do not care, but because nobody showed them what the conversation sounds like.",
+      "Most Christians have never led anyone to Jesus, not because they do not care, but because nobody showed them what the conversation sounds like.",
   },
   {
     slug: "what-is-the-great-commission",
@@ -196,29 +196,29 @@ export const postsMeta = [
     tags: ["Oikos", "Foundations", "Evangelism"],
     kicker: "Start here",
     excerpt:
-      "Jesus did not give the seventy-two a script. He told them to look for one particular kind of person — and stay.",
+      "Jesus did not give the seventy-two a script. He told them to look for one particular kind of person, and stay.",
   },
   {
     slug: "talking-about-jesus-with-family-at-the-holidays",
     order: 17,
     title: "How to Talk About Jesus With Family at Thanksgiving and Christmas",
     description:
-      "How to share your faith with family over the holidays without preaching or staying silent — gratitude questions, grace at the table, what to do when it gets tense, and hope for the only believer at the table.",
+      "How to share your faith with family over the holidays without preaching or staying silent: gratitude questions, grace at the table, what to do when it gets tense, and hope for the only believer at the table.",
     date: "2026-10-18",
     readingTime: "5 min read",
     tags: ["Share", "Family", "Practical"],
     kicker: "Step three · Share",
     excerpt:
-      "Not the street, not the office — the dinner table. Here is the way between preaching over the turkey and saying nothing.",
+      "Not the street, not the office: the dinner table. Here is the way between preaching over the turkey and saying nothing.",
   },
   {
     slug: "free-printable-oikos-map-template",
     order: 18,
-    title: "Free Printable Oikos Map Template (PDF) — and How to Use It",
+    title: "Free Printable Oikos Map Template (PDF), and How to Use It",
     description:
-      "Download a free two-page printable Oikos Map: circles for family, friends, work, school and neighbours, plus a five-person prayer and next-step plan — with ideas for churches, small groups and youth groups.",
+      "Download a free two-page printable Oikos Map: circles for family, friends, work, school and neighbours, plus a five-person prayer and next-step plan, with ideas for churches, small groups and youth groups.",
     date: "2026-10-18",
-    readingTime: "5 min read",
+    readingTime: "4 min read",
     tags: ["Oikos", "Practical", "Prayer"],
     kicker: "Start here",
     excerpt:
@@ -248,7 +248,7 @@ export const postsMeta = [
     tags: ["Prayer", "Practical", "Care"],
     kicker: "Step one · Pray",
     excerpt:
-      "Prayer walking turns scenery into people. Here is how to do it — quietly, simply, and in thirty minutes.",
+      "Prayer walking turns scenery into people. Here is how to do it: quietly, simply, and in thirty minutes.",
   },
   {
     slug: "how-to-start-a-bible-study-with-friends",
@@ -268,13 +268,13 @@ export const postsMeta = [
     order: 22,
     title: "30 Spiritual Conversation Starters: Questions That Open Faith Conversations",
     description:
-      "Thirty genuine questions that open spiritual conversations naturally — from light to deep, about life, meaning, faith, Jesus and pain — plus how to follow up when someone answers.",
+      "Thirty genuine questions that open spiritual conversations naturally (from light to deep, about life, meaning, faith, Jesus and pain), plus how to follow up when someone answers.",
     date: "2026-10-18",
     readingTime: "5 min read",
     tags: ["Share", "Evangelism", "Practical"],
     kicker: "Step three · Share",
     excerpt:
-      "Most faith conversations do not start with a speech. They start with a good question — and someone willing to listen.",
+      "Most faith conversations do not start with a speech. They start with a good question, and someone willing to listen.",
   },
   {
     slug: "who-is-my-neighbour",
@@ -300,20 +300,20 @@ export const postsMeta = [
     tags: ["Share", "Evangelism", "Practical"],
     kicker: "Step three · Share",
     excerpt:
-      "School might be the hardest place to be a Christian — and the place where you have the most influence.",
+      "School might be the hardest place to be a Christian, and the place where you have the most influence.",
   },
   {
     slug: "bible-verses-about-evangelism",
     order: 25,
     title: "25 Bible Verses About Evangelism and Sharing Your Faith",
     description:
-      "Twenty-five Bible verses about evangelism, grouped by theme — the command, the message, why it matters, courage, gentleness, sowing and harvest — each with a one-line takeaway.",
+      "Twenty-five Bible verses about evangelism, grouped by theme (the command, the message, why it matters, courage, gentleness, sowing and harvest), each with a one-line takeaway.",
     date: "2026-10-18",
     readingTime: "7 min read",
     tags: ["Share", "Scripture", "Evangelism"],
     kicker: "Step three · Share",
     excerpt:
-      "Nervous about sharing your faith? The Bible has a lot to say to you — about the message, the courage and who makes it grow.",
+      "Nervous about sharing your faith? The Bible has a lot to say to you: about the message, the courage and who makes it grow.",
   },
   {
     slug: "biblical-hospitality",
@@ -365,14 +365,14 @@ export const postsMeta = [
     tags: ["Disciple", "Family", "Practical"],
     kicker: "Step four · Disciple",
     excerpt:
-      "Few things matter more to Christian parents — and few feel more intimidating to talk about. Here is a gentle way in.",
+      "Few things matter more to Christian parents, and few feel more intimidating to talk about. Here is a gentle way in.",
   },
   {
     slug: "answering-common-objections-to-christianity",
     order: 30,
     title: "How to Answer 5 Common Objections to Christianity (With Gentleness and Respect)",
     description:
-      "Honest, gentle starting points for five common objections — suffering, other religions, hypocrites, being a good person, and trusting the Bible — and the posture that keeps the conversation open.",
+      "Honest, gentle starting points for five common objections (suffering, other religions, hypocrites, being a good person, and trusting the Bible), and the posture that keeps the conversation open.",
     date: "2026-10-18",
     readingTime: "6 min read",
     tags: ["Share", "Evangelism", "Scripture"],
@@ -385,7 +385,7 @@ export const postsMeta = [
     order: 31,
     title: "The Complete Guide to Oikos Evangelism: Pray, Care, Share, Disciple, Send",
     description:
-      "What oikos evangelism is, why it is how the Gospel has always spread, and a five-step rhythm for reaching the people already around you — with a practical guide for every step.",
+      "What oikos evangelism is, why it is how the Gospel has always spread, and a five-step rhythm for reaching the people already around you, with a practical guide for every step.",
     date: "2026-10-20",
     readingTime: "8 min read",
     tags: ["Oikos", "Foundations", "Evangelism"],
@@ -424,7 +424,7 @@ export const postsMeta = [
     order: 34,
     title: "What Is the Gospel? The Good News of Jesus in Plain Words",
     description:
-      "What the Gospel is in one sentence, the whole story in four movements, the key Bible verses, what the Gospel is not, how to respond — and a one-minute way to explain it to a friend.",
+      "What the Gospel is in one sentence, the whole story in four movements, the key Bible verses, what the Gospel is not, how to respond, and a one-minute way to explain it to a friend.",
     date: "2026-10-21",
     readingTime: "5 min read",
     tags: ["Foundations", "Evangelism", "Scripture"],
@@ -437,7 +437,7 @@ export const postsMeta = [
     order: 35,
     title: "How to Overcome Fear of Sharing Your Faith",
     description:
-      "The five fears most Christians feel about evangelism — rejection, not knowing what to say, ruining a friendship, looking weird, failing — what the Bible says to each, and small steps that build courage.",
+      "The five fears most Christians feel about evangelism (rejection, not knowing what to say, ruining a friendship, looking weird, failing), what the Bible says to each, and small steps that build courage.",
     date: "2026-10-21",
     readingTime: "5 min read",
     tags: ["Share", "Evangelism", "Scripture"],
@@ -463,7 +463,7 @@ export const postsMeta = [
     order: 37,
     title: "25 Days of Advent Prayer for the People You Love (Free Calendar)",
     description:
-      "An Advent prayer calendar for December 1 to Christmas Day: one verse and one short prayer a day for the people on your map, following hope, peace, joy and love — with a free calendar file for your phone.",
+      "An Advent prayer calendar for December 1 to Christmas Day: one verse and one short prayer a day for the people on your map, following hope, peace, joy and love, with a free calendar file for your phone.",
     date: "2026-11-04",
     readingTime: "8 min read",
     tags: ["Prayer", "Scripture", "Family"],
@@ -476,7 +476,7 @@ export const postsMeta = [
     order: 38,
     title: "25 Bible Verses About Loving Your Neighbour",
     description:
-      "Twenty-five Bible verses about loving your neighbour as yourself — the command, who counts as your neighbour, what love looks like and love in action — each with one way to live it this week.",
+      "Twenty-five Bible verses about loving your neighbour as yourself (the command, who counts as your neighbour, what love looks like and love in action), each with one way to live it this week.",
     date: "2026-11-05",
     readingTime: "6 min read",
     tags: ["Care", "Scripture", "Practical"],
@@ -489,20 +489,20 @@ export const postsMeta = [
     order: 39,
     title: "25 Bible Verses About Discipleship and Making Disciples",
     description:
-      "Twenty-five Bible verses about discipleship — the call to follow, the cost, the marks of a disciple, being transformed, growing together and making disciples — each with a one-line takeaway.",
+      "Twenty-five Bible verses about discipleship (the call to follow, the cost, the marks of a disciple, being transformed, growing together and making disciples), each with a one-line takeaway.",
     date: "2026-11-05",
     readingTime: "6 min read",
     tags: ["Disciple", "Scripture", "Foundations"],
     kicker: "Step four · Disciple",
     excerpt:
-      "Jesus did not call people to attend something. He called them to follow Him — and help others do the same.",
+      "Jesus did not call people to attend something. He called them to follow Him, and help others do the same.",
   },
   {
     slug: "christmas-bible-verses-to-share",
     order: 40,
     title: "25 Christmas Bible Verses to Share With Friends and Family",
     description:
-      "The best Christmas Bible verses for cards, texts, captions and conversations — the promise, the announcement, the birth and what it means — with a tap-to-copy button for each.",
+      "The best Christmas Bible verses for cards, texts, captions and conversations (the promise, the announcement, the birth and what it means), with a tap-to-copy button for each.",
     date: "2026-11-05",
     readingTime: "6 min read",
     tags: ["Share", "Scripture", "Family"],
@@ -625,7 +625,7 @@ export const readingPath = [
   {
     id: 'pray',
     label: 'Pray',
-    note: 'Name people before God, daily — then widen it to your street and city.',
+    note: 'Name people before God, daily, then widen it to your street and city.',
     slugs: ['how-to-pray-for-unsaved-family-and-friends', 'bible-verses-to-pray-for-unsaved-loved-ones', 'advent-prayer-calendar-for-your-oikos', 'christmas-prayers-for-family-and-friends', 'new-year-bible-verses', 'how-to-prayer-walk', 'praying-for-your-city'],
   },
   {

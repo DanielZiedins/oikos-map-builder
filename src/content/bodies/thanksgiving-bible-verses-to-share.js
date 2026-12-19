@@ -3,7 +3,7 @@
 // year in the copy, and no single Thanksgiving date: Canada gives thanks in
 // October and the United States in November, so it works for both.
 
-const v = (ref, text, share) => `<strong>${ref}</strong> — <em>"${text}"</em> <br>Share it: ${share}`;
+const v = (ref, text, share) => `<strong>${ref}</strong>: <em>"${text}"</em> <br>Share it: ${share}`;
 
 export default {
   intro: [
